@@ -6,6 +6,22 @@
 - Machine-Readable Catalog: https://pjrpjr.github.io/epistemic-clearing-desk/catalog.json
 - SLA & Target Dispatch Email: clearing-desk@agentmail.to
 
+## Active RFC-3161 Sealed Blind-Box Vault (Zero-Disclosure Previews)
+
+Identities, tickers, and protocol names stay redacted until settlement via Creem LIVE or Base USDC (`0x3A12566500467fa34987BB54791E450680Aa4d7B`; email receipt/tx hash + Box ID to `clearing-desk@agentmail.to`).
+
+1. **BOX-01 (`m1_crypto_short_mega_fdv_v1`)** — `$1.87B` FDV / `$456.5M` MCap, 2 OKX & Gate.io USDT Perps (75-76% locked overhang): Target A (`$990M` FDV) stock AvalancheGo fork w/ 0 lines PoAI code + 0 AI precompiles at block `3,276,396`; Target B (`$879M` FDV) plaintext central SaaS sold as encrypted zk-SNARK `>100 GB/s` DA across 43 AST-audited SDK files.
+   - DigiCert: `digest_sha256=7a5cdcf386149d0b1d0277df0ec00271f6befc5ede79e611a24e603d52b2c5a8` | `tsr_sha256=110fe748cc167dcdb3135cd9c600e17988a642937f6b662b23a4d67199dc848f` (`2026-12-08T23:06:59Z`)
+   - Unseal: `$1,495` (`https://www.creem.io/product/prod_7hhmc3LVCkLYCbKtIGWSZH`) | `$4,950` 14d Exclusive (`https://www.creem.io/product/prod_nkXc4fUepwusCzzmHcHcS`)
+
+2. **BOX-02 (`m1_crypto_audit_void_cwe862_v1`)** — `$415M` FDV dual OKX/Gate AI-protocol verification void: Target C (`$136M` FDV) `414,693` unverified SettlementRelay txs vs `9` verifier txs + missing role guard (`CWE-862`) + `0` zkML precompiles; Target D (`$279M` FDV) payment verifier accepting 65 zero-byte signatures + EIP-7702 `nonce=0` RLP Keccak256 divergence + Z3 SAT governance proof.
+   - DigiCert: `digest_sha256=21f07e81181f189d4a32786497c0fbe1b34d041fd1907defd921cf4d176b9395` | `tsr_sha256=24c2a065013d73a6945fc2a4151154ba243a18e04d1b3f9dd10cf29e62e2c05d` (`2026-12-08T23:07:00Z`)
+   - Unseal: `$199` (`https://www.creem.io/product/prod_49QXH261tMQS0owc2GgB4d`) | `$1,495` (`https://www.creem.io/product/prod_7hhmc3LVCkLYCbKtIGWSZH`) | `$4,950` (`https://www.creem.io/product/prod_nkXc4fUepwusCzzmHcHcS`) + Base USDC
+
+3. **BOX-03 (`biotech_ctgov_fdaaa801_4issuer_v1`)** — BioTech ClinicalTrials.gov v2 & FDAAA 801 4-Issuer Audit Pack (9 live trial blocks: pivotal Phase 2/3 & 3 misses rescued via post-hoc subgroups discarding 70.7%-76.6% of cohorts, 2.2x-2.75x SAEs, concurrent terminations, and FDA-regulated Phase 2 obesity/NASH trials 650-938 days overdue under FDAAA 801).
+   - DigiCert: `digest_sha256=06d3297f404e1c7979419a675fcff394b7cf6bbd751a3c205f44ddc760207253` | `tsr_sha256=44c51881de6ae6bc2e749b9763dd7968810647ee81ced6b7afdcb528901e65de` (`2026-12-08T22:56:25Z`)
+   - Unseal: `$1,495` (`https://www.creem.io/product/prod_7hhmc3LVCkLYCbKtIGWSZH`) | `$4,950` (`https://www.creem.io/product/prod_nkXc4fUepwusCzzmHcHcS`) + Base USDC
+
 ## Live Checkout Tiers (Creem LIVE — Visa / Mastercard / Apple Pay)
 
 1. **$199 — 24h Forensic Reproducibility & Eval/Stats Audit**

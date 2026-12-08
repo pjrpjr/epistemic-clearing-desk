@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Epistemic Liquidation Clearing Desk — Forensic Verification &amp; Due Diligence</title>
-<meta name="description" content="Institutional deterministic forensic verification: AST/Z3 eval audits, hardware roofline physics, ClinicalTrials.gov v2 protocol diffs, GRIM/GRIMMER statistical audits, and DigiCert RFC-3161 blind-box settlement.">
+<meta name="description" content="Institutional deterministic forensic verification &amp; active DigiCert RFC-3161 sealed blind-box vault: crypto/AI technical short diligence, AST/Z3 audits, roofline physics, ClinicalTrials.gov v2 &amp; FDAAA 801 audits.">
 <link rel="canonical" href="https://pjrpjr.github.io/epistemic-clearing-desk/">
 <style>
 :root{--bg:#0a0e14;--panel:#111722;--inset:#0c1119;--ink:#e6edf3;--muted:#94a3b8;--dim:#64748b;--line:#1e293b;--line-hi:#334155;--accent:#10b981;--accent-dim:rgba(16,185,129,.12);--gold:#c9a24b;--gold-dim:rgba(201,162,75,.12);--serif:Georgia,"Iowan Old Style","Palatino Linotype",Times,serif;--sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--mono:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}
@@ -70,11 +70,26 @@ pre{margin:10px 0 0;background:var(--inset);border:1px solid var(--line-hi);bord
 .two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .formula{font:12.5px/1.4 var(--mono);color:#a7f3d0;background:var(--inset);border:1px solid rgba(16,185,129,.3);padding:10px 12px;border-radius:3px;margin:9px 0}
 .muted{color:var(--muted);font-size:13px;margin:0 0 10px}
+.vbox{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:4px;padding:18px 20px;margin-bottom:14px}
+.vbox.em{border-left-color:var(--accent)}
+.vmeta{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}
+.pill{font:10.5px/1.2 var(--mono);padding:3px 7px;border-radius:2px;background:var(--inset);border:1px solid var(--line-hi);color:#cbd5e1}
+.pill.gold{border-color:rgba(201,162,75,.45);color:var(--gold);background:var(--gold-dim)}
+.vcols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:10px 0}
+.vtgt{background:var(--inset);border:1px solid var(--line);border-radius:3px;padding:11px 13px;font-size:12.5px;color:var(--muted);line-height:1.5}
+.vtgt strong{display:block;font:600 11.8px/1.3 var(--mono);color:#f1f5f9;margin-bottom:5px}
+.vact{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.vbtn{display:inline-flex;align-items:center;font:600 11.8px/1.2 var(--mono);padding:8px 12px;border-radius:3px;border:1px solid rgba(16,185,129,.55);background:var(--accent-dim);color:#a7f3d0;transition:background .15s,border-color .15s}
+.vbtn:hover{background:rgba(16,185,129,.22);border-color:var(--accent);color:#ecfdf5;text-decoration:none}
+.vbtn.gold{background:rgba(201,162,75,.16);border-color:rgba(201,162,75,.6);color:#f5deb3}
+.vbtn.gold:hover{background:rgba(201,162,75,.28);border-color:var(--gold);color:#fff8eb}
+.vbtn.ghost{background:var(--inset);border-color:var(--line-hi);color:var(--muted)}
+.vbtn.ghost:hover{border-color:var(--accent);color:#a7f3d0}
 footer{padding:26px 0 38px;font-size:12px;color:var(--dim)}
 .foot-row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:12px}
 .foot-links{display:flex;gap:16px;flex-wrap:wrap;font:11.5px/1.2 var(--mono)}
 .fine{font-size:11.5px;line-height:1.55;border-top:1px solid var(--line);padding-top:12px}
-@media(max-width:900px){.tiers,.kpis,.rail,.two-col,.kv-grid{grid-template-columns:1fr}.rail-side{border-left:0;border-top:1px solid var(--line);padding-left:0;padding-top:12px}}
+@media(max-width:900px){.tiers,.kpis,.rail,.two-col,.kv-grid,.vcols{grid-template-columns:1fr}.rail-side{border-left:0;border-top:1px solid var(--line);padding-left:0;padding-top:12px}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://pjrpjr.github.io/epistemic-clearing-desk/#org","name":"Epistemic Liquidation Clearing Desk","url":"https://pjrpjr.github.io/epistemic-clearing-desk/","email":"clearing-desk@agentmail.to","sameAs":["https://github.com/pjrpjr/epistemic-clearing-desk","https://github.com/pjrpjr/academic-sota-falsifier-viral-engine"]},{"@type":"Service","name":"Epistemic Liquidation Clearing Desk — Forensic Verification & Due Diligence","provider":{"@id":"https://pjrpjr.github.io/epistemic-clearing-desk/#org"},"serviceType":"Quantitative Forensic Verification, AI Eval Auditing, and Technical Due Diligence","hasOfferCatalog":{"@type":"OfferCatalog","name":"Live Clearing Tiers","itemListElement":[{"@type":"Offer","sku":"prod_49QXH261tMQS0owc2GgB4d","name":"24h Forensic Reproducibility & Eval/Stats Audit","price":"199","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.creem.io/product/prod_49QXH261tMQS0owc2GgB4d"},{"@type":"Offer","sku":"prod_7hhmc3LVCkLYCbKtIGWSZH","name":"Institutional AI / BioTech Deep Due Diligence & Blind-Box Unseal","price":"1495","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.creem.io/product/prod_7hhmc3LVCkLYCbKtIGWSZH"},{"@type":"Offer","sku":"prod_nkXc4fUepwusCzzmHcHcS","name":"Exclusive Short-Research / Pre-Litigation Blind-Box Buyout (30-Day Embargo)","price":"4950","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.creem.io/product/prod_nkXc4fUepwusCzzmHcHcS"}]}}]}</script>
 </head>
@@ -83,6 +98,7 @@ footer{padding:26px 0 38px;font-size:12px;color:var(--dim)}
   <div class="wrap nav">
     <div class="brand"><span class="dot" aria-hidden="true"></span>Epistemic Liquidation Clearing Desk</div>
     <nav class="navlinks" aria-label="Primary">
+      <a href="#vault">Sealed Vault</a>
       <a href="#tiers">Checkout Tiers</a>
       <a href="#usdc">Base USDC Rail</a>
       <a href="#proofs">Public Proofs</a>
@@ -104,6 +120,66 @@ footer{padding:26px 0 38px;font-size:12px;color:var(--dim)}
       <div class="kpi"><div class="label">C99 Guard Kernel</div><div class="val">5.9x–8.97x</div><div class="sub">Bit-exact vs Python baseline</div></div>
       <div class="kpi"><div class="label">H100 SXM Roofline</div><div class="val">23.93 tok/s</div><div class="sub">70B FP16 batch-1 physics ceiling</div></div>
     </div>
+  </section>
+
+  <section id="vault">
+    <div class="sec-head">
+      <h2>Active RFC-3161 Sealed Blind-Box Vault (Zero-Disclosure Previews)</h2>
+      <span class="sec-tag">3 Live DigiCert-Sealed Packs &middot; Identities Redacted Until Settlement</span>
+    </div>
+    <p class="muted" style="margin-bottom:14px">Cryptographically sealed via DigiCert RFC-3161 prior to circulation. Previews withhold all tickers, protocol names, and issuer IDs; Creem LIVE or Base USDC settlement triggers immediate salt reveal, commit-pinned diffs, primary-source receipts, and deterministic repro scripts (email receipt/tx hash + Box ID to <a href="mailto:clearing-desk@agentmail.to">clearing-desk@agentmail.to</a>).</p>
+    <article class="vbox" id="box-01">
+      <div class="proof-top"><h3>BOX-01 &middot; Dual Liquid AI-Token Short Dossier</h3><span class="badge">DigiCert RFC-3161 &middot; 2026-12-08T23:06:59Z</span></div>
+      <div class="vmeta"><span class="pill gold">$1.87B Combined FDV / $456.5M MCap</span><span class="pill">2 Liquid OKX &amp; Gate.io USDT Perpetuals</span><span class="pill">75–76% Locked Overhang</span><span class="pill">2/2 Repro PASS</span></div>
+      <div class="vcols">
+        <div class="vtgt"><strong>Target A &middot; $990M FDV ($237M MCap &middot; OKX/Gate Perp)</strong>Stock AvalancheGo/Subnet-EVM fork marketed as "PoAI Layer-1": upstream diff across 40 org repos shows only 6 CI/route-alias changes, <code>0</code> lines PoAI/Shapley code, and an admin <code>TxDenyList</code> precompile; live mainnet block <code>3,276,396</code> confirms 4 stock Avalanche precompiles + <code>0</code> AI precompiles.</div>
+        <div class="vtgt"><strong>Target B &middot; $879M FDV ($220M MCap &middot; OKX/Gate Perp)</strong>Plaintext centralized SaaS sold as encrypted zk-SNARK AI Memory + <code>&gt;100 GB/s</code> DA (781,250x ETH blob DA): 43 AST-audited SDK files contain <code>0</code> encryption/ZK imports and POST plaintext JSON to a central API; Go DA SDK marks ZK proof export future work; DA &amp; Governance are testnet-only.</div>
+      </div>
+      <div class="kv-grid">
+        <div class="kv"><div class="k">DigiCert digest_sha256</div><div class="v">7a5cdcf386149d0b1d0277df0ec00271f6befc5ede79e611a24e603d52b2c5a8</div></div>
+        <div class="kv"><div class="k">DigiCert tsr_sha256</div><div class="v">110fe748cc167dcdb3135cd9c600e17988a642937f6b662b23a4d67199dc848f</div></div>
+      </div>
+      <div class="vact">
+        <a class="vbtn" href="https://www.creem.io/product/prod_7hhmc3LVCkLYCbKtIGWSZH" target="_blank" rel="noopener">Unseal Non-Exclusive — $1,495 &rarr;</a>
+        <a class="vbtn gold" href="https://www.creem.io/product/prod_nkXc4fUepwusCzzmHcHcS" target="_blank" rel="noopener">14-Day Exclusive Buyout — $4,950 &rarr;</a>
+        <a class="vbtn ghost" href="#usdc">Base USDC Rail</a>
+      </div>
+    </article>
+    <article class="vbox em" id="box-02">
+      <div class="proof-top"><h3>BOX-02 &middot; Dual AI-Protocol Cryptographic Verification Void &amp; Security Pack</h3><span class="badge">DigiCert RFC-3161 &middot; 2026-12-08T23:07:00Z</span></div>
+      <div class="vmeta"><span class="pill gold">$415M Combined FDV / $176.6M MCap</span><span class="pill">Dual OKX &amp; Gate.io AI-Protocol Perps</span><span class="pill">CWE-862 + Keccak256 RLP + Z3 SAT</span><span class="pill">2/2 Repro PASS</span></div>
+      <div class="vcols">
+        <div class="vtgt"><strong>Target C &middot; $136M FDV ($34M MCap &middot; OKX/Gate Perp)</strong>"Verifiable TEE AI Network" verification void: live explorer shows <code>414,693</code> unverified on-chain <code>SettlementRelay</code> txs (pure event emits) vs <code>9</code> verifier txs across 4 verifier contracts; active settlement contract omits role guard (<code>CWE-862</code>); live EVM exposes <code>0</code> zkML precompiles.</div>
+        <div class="vtgt"><strong>Target D &middot; $279M FDV ($143M MCap &middot; Gate Perp)</strong>"EIP-7702 AI Payment &amp; DAO Protocol" bypass: exported payment verifier accepts 65 zero-byte signatures (length check only) while settlement returns mock hashes; facilitator has EIP-7702 <code>nonce=0</code> RLP Keccak256 divergence; Z3 SAT proof shows <code>10^18</code> post-deadline vote injection with <code>0</code> balance.</div>
+      </div>
+      <div class="kv-grid">
+        <div class="kv"><div class="k">DigiCert digest_sha256</div><div class="v">21f07e81181f189d4a32786497c0fbe1b34d041fd1907defd921cf4d176b9395</div></div>
+        <div class="kv"><div class="k">DigiCert tsr_sha256</div><div class="v">24c2a065013d73a6945fc2a4151154ba243a18e04d1b3f9dd10cf29e62e2c05d</div></div>
+      </div>
+      <div class="vact">
+        <a class="vbtn" href="https://www.creem.io/product/prod_49QXH261tMQS0owc2GgB4d" target="_blank" rel="noopener">Triage / Patch — $199 &rarr;</a>
+        <a class="vbtn" href="https://www.creem.io/product/prod_7hhmc3LVCkLYCbKtIGWSZH" target="_blank" rel="noopener">Institutional Pack — $1,495 &rarr;</a>
+        <a class="vbtn gold" href="https://www.creem.io/product/prod_nkXc4fUepwusCzzmHcHcS" target="_blank" rel="noopener">Exclusive Buyout — $4,950 &rarr;</a>
+        <a class="vbtn ghost" href="#usdc">Base USDC Rail</a>
+      </div>
+    </article>
+    <article class="vbox" id="box-03" style="margin-bottom:0">
+      <div class="proof-top"><h3>BOX-03 &middot; BioTech ClinicalTrials.gov v2 &amp; FDAAA 801 4-Issuer Audit Pack</h3><span class="badge">DigiCert RFC-3161 &middot; 2026-12-08T22:56:25Z</span></div>
+      <div class="vmeta"><span class="pill gold">4 US Public BioTech / AI-Bio Issuers</span><span class="pill">9 Live ClinicalTrials.gov v2 Trial Blocks</span><span class="pill">FDAAA 801 / 42 CFR 11.44 Audit</span></div>
+      <div class="vcols">
+        <div class="vtgt"><strong>Pivotal Clinical Misses &amp; Safety Asymmetries (Issuers 1–3)</strong>Live ClinicalTrials.gov v2 <code>resultsSection</code> diffs: double Phase 2/3 &amp; Phase 3 misses rescued via post-hoc subgroups discarding 70.7%–76.6% of cohorts (2.2x SAEs, 0 formal p-values); Phase 2 efficacy trailing placebo + 3 concurrent Phase 2/3 terminations; Phase 3 miss (<code>p=0.2441</code>, 2.75x SAEs) + triple gene-therapy terminations + &gt;37-month overdue safety-terminated results.</div>
+        <div class="vtgt"><strong>Statutory FDAAA 801 Non-Compliance (Issuer 4 &amp; Peer Pair)</strong>Flagship FDA-regulated Phase 2 obesity &amp; NASH trials (<code>isFdaRegulatedDrug=true</code>, US sites, <code>hasResults=false</code>, zero delay certifications) verified <code>650</code>–<code>938</code> days overdue past the 12-month FDAAA 801 / 42 CFR 11.44 deadline despite journal publication, with full registry JSON snapshots.</div>
+      </div>
+      <div class="kv-grid">
+        <div class="kv"><div class="k">DigiCert digest_sha256</div><div class="v">06d3297f404e1c7979419a675fcff394b7cf6bbd751a3c205f44ddc760207253</div></div>
+        <div class="kv"><div class="k">DigiCert tsr_sha256</div><div class="v">44c51881de6ae6bc2e749b9763dd7968810647ee81ced6b7afdcb528901e65de</div></div>
+      </div>
+      <div class="vact">
+        <a class="vbtn" href="https://www.creem.io/product/prod_7hhmc3LVCkLYCbKtIGWSZH" target="_blank" rel="noopener">Unseal Non-Exclusive — $1,495 &rarr;</a>
+        <a class="vbtn gold" href="https://www.creem.io/product/prod_nkXc4fUepwusCzzmHcHcS" target="_blank" rel="noopener">Exclusive Buyout — $4,950 &rarr;</a>
+        <a class="vbtn ghost" href="#usdc">Base USDC Rail</a>
+      </div>
+    </article>
   </section>
 
   <section id="tiers">
