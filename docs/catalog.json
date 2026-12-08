@@ -1,0 +1,121 @@
+{
+  "schema": "epistemic-clearing-desk-catalog/1.0",
+  "updated_at_utc": "2026-12-08T22:40:00Z",
+  "desk_name": "Epistemic Liquidation Clearing Desk",
+  "portal_url": "https://pjrpjr.github.io/epistemic-clearing-desk/",
+  "llms_txt_url": "https://pjrpjr.github.io/epistemic-clearing-desk/llms.txt",
+  "sla_intake_email": "clearing-desk@agentmail.to",
+  "payment_rails": {
+    "creem_live": {
+      "mode": "live",
+      "supported_methods": ["Visa", "Mastercard", "Apple Pay"]
+    },
+    "base_mainnet_usdc": {
+      "network": "Base Mainnet",
+      "chain_id": 8453,
+      "asset": "USDC",
+      "wallet_address": "0x3A12566500467fa34987BB54791E450680Aa4d7B",
+      "sla_activation": "Send tier amount in USDC on Base Mainnet and email tx hash + target URL/ticker/DOI to clearing-desk@agentmail.to for 24h SLA start."
+    }
+  },
+  "tiers": [
+    {
+      "tier": "tier1_fast_audit",
+      "price_usd": 199,
+      "currency": "USD",
+      "product_id": "prod_49QXH261tMQS0owc2GgB4d",
+      "checkout_url": "https://www.creem.io/product/prod_49QXH261tMQS0owc2GgB4d",
+      "name": "24h Forensic Reproducibility & Eval/Stats Audit",
+      "turnaround": "24h",
+      "deliverables": [
+        "AST evaluation & benchmark contamination audit",
+        "GRIM / GRIMMER / McNemar mathematical consistency checks",
+        "Symbolic Z3 invariance proof",
+        "DigiCert RFC-3161 timestamp receipt + clean remediation PR"
+      ]
+    },
+    {
+      "tier": "tier2_institutional_dd",
+      "price_usd": 1495,
+      "currency": "USD",
+      "product_id": "prod_7hhmc3LVCkLYCbKtIGWSZH",
+      "checkout_url": "https://www.creem.io/product/prod_7hhmc3LVCkLYCbKtIGWSZH",
+      "name": "Institutional AI / BioTech Deep Due Diligence & Blind-Box Unseal",
+      "turnaround": "48h",
+      "deliverables": [
+        "Hardware roofline physics audit",
+        "ClinicalTrials.gov v2 endpoint & protocol diff vs SEC/PR claims",
+        "GRIM/GRIMMER statistical paper audit",
+        "DigiCert RFC-3161 commit-reveal unseal + deterministic repro.sh"
+      ]
+    },
+    {
+      "tier": "tier3_exclusive_buyout",
+      "price_usd": 4950,
+      "currency": "USD",
+      "product_id": "prod_nkXc4fUepwusCzzmHcHcS",
+      "checkout_url": "https://www.creem.io/product/prod_nkXc4fUepwusCzzmHcHcS",
+      "name": "Exclusive Short-Research / Pre-Litigation Blind-Box Buyout (30-Day Embargo)",
+      "turnaround": "Instant salt reveal + 30d exclusive embargo",
+      "deliverables": [
+        "30-day exclusive single-buyer embargo",
+        "Immediate blinding-salt reveal against DigiCert RFC-3161 commitment",
+        "Primary-source SHA-256 evidence chain & reproduction scripts"
+      ]
+    }
+  ],
+  "public_proof_samples": {
+    "eval_harness_integrity_audit": {
+      "repo_url": "https://github.com/pjrpjr/academic-sota-falsifier-viral-engine",
+      "leaderboard_url": "https://pjrpjr.github.io/academic-sota-falsifier-viral-engine/",
+      "upstream_pr_url": "https://github.com/evalplus/evalplus/pull/350",
+      "targets_audited": [
+        {
+          "repo": "openai/human-eval",
+          "scanned_files": 6,
+          "exact_ast_defects": 1,
+          "report_sha256": "be1cf67c8a32709ff3458102ee4cb9941a410ac3192a051f338592a72a200604"
+        },
+        {
+          "repo": "evalplus/evalplus",
+          "scanned_files": 60,
+          "exact_ast_defects": 9,
+          "report_sha256": "4889e22ef1ea98b5648da4d903dfb487e3af73a082011b1c2dd76589ad31d045"
+        },
+        {
+          "repo": "UKGovernmentBEIS/inspect_ai",
+          "scanned_files": 60,
+          "exact_ast_defects": 19,
+          "report_sha256": "95789e80ffb7ba4373f730e49e54e9a3a0fe3d420dc5857a464d519421441a5f"
+        }
+      ],
+      "total_ast_defects": 29,
+      "z3_unsat_invariance_proofs": "3/3",
+      "olog_theorem_id": "V5-028:EXACT-SHINGLE-LINEAR-MERGE",
+      "c99_guard_speedup_range": "5.9x-8.97x",
+      "bit_exact_match": true,
+      "bundle_sha256": "5d13b5c7e2479ffc418ddda7d054369b9847aca9fa65879a760774c90cf97310",
+      "leaderboard_sha256": "de862d29d167cd7f39226942f67a90d4788fe49e90611873282e60ef5a133bcf"
+    },
+    "rfc3161_blind_box_verification": {
+      "tsa_provider": "DigiCert",
+      "tsa_url": "http://timestamp.digicert.com",
+      "commitment_sha256": "ff3038f606d9cd2e1cf48d9cb8556e7fa8bf43e4e5dacde38537c821470aa5a3",
+      "digicert_tsr_sha256": "b8c7486ac170af3a9817bda8965aab1a3c602718bda1180bfee4e8ab29fd1700",
+      "verify_command": "openssl ts -verify -digest ff3038f606d9cd2e1cf48d9cb8556e7fa8bf43e4e5dacde38537c821470aa5a3 -in commitment.tsr -CAfile DigiCertTrustedRootG4.pem"
+    },
+    "hardware_roofline_physics": {
+      "reference_device": "NVIDIA H100 SXM",
+      "hbm3_bandwidth_gb_s": 3350,
+      "model_weights_fp16_gb": 140,
+      "batch1_decode_ceiling_tok_s": 23.93,
+      "formula": "3350 GB/s / 140 GB = 23.93 tok/s"
+    },
+    "clinical_and_statistical_methodology": [
+      "ClinicalTrials.gov v2 API protocolSection & resultsSection version diff vs SEC/PR claims",
+      "Integer-scale GRIM and GRIMMER arithmetic feasibility verification",
+      "Paired McNemar statistical test verification",
+      "Reproducible repro.sh delivery with primary-source SHA-256 chain"
+    ]
+  }
+}

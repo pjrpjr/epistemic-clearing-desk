@@ -1,0 +1,8 @@
+.DS_Store
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.*
+sealed_dossiers/
+__pycache__/

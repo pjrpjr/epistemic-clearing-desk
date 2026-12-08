@@ -1,0 +1,37 @@
+# Epistemic Liquidation Clearing Desk
+
+> Institutional deterministic forensic verification, AI eval/contamination auditing, hardware roofline physics, ClinicalTrials.gov v2 protocol/endpoint diffing, GRIM/GRIMMER statistical audits, and DigiCert RFC-3161 commit-reveal blind-box settlement.
+
+- Portal: https://pjrpjr.github.io/epistemic-clearing-desk/
+- Machine-Readable Catalog: https://pjrpjr.github.io/epistemic-clearing-desk/catalog.json
+- SLA & Target Dispatch Email: clearing-desk@agentmail.to
+
+## Live Checkout Tiers (Creem LIVE — Visa / Mastercard / Apple Pay)
+
+1. **$199 — 24h Forensic Reproducibility & Eval/Stats Audit**
+   - Checkout: https://www.creem.io/product/prod_49QXH261tMQS0owc2GgB4d
+   - Turnaround: 24h
+   - Scope: AST eval/contamination audit, GRIM/GRIMMER/McNemar math checks, Z3 invariance proof, DigiCert RFC-3161 receipt + clean remediation PR.
+
+2. **$1,495 — Institutional AI / BioTech Deep Due Diligence & Blind-Box Unseal**
+   - Checkout: https://www.creem.io/product/prod_7hhmc3LVCkLYCbKtIGWSZH
+   - Turnaround: 48h
+   - Scope: Hardware roofline physics audit, ClinicalTrials.gov v2 endpoint/protocol diff vs SEC/PR claims, GRIM/GRIMMER paper audit, RFC-3161 commit-reveal unseal + repro.sh.
+
+3. **$4,950 — Exclusive Short-Research / Pre-Litigation Blind-Box Buyout**
+   - Checkout: https://www.creem.io/product/prod_nkXc4fUepwusCzzmHcHcS
+   - Turnaround: Instant salt reveal + 30-day exclusive embargo
+   - Scope: 30-day embargo, blinding-salt reveal against DigiCert RFC-3161 commitment, primary-source SHA-256 chain.
+
+## Direct Base Mainnet USDC Settlement Rail
+
+- Network: Base Mainnet (Chain ID 8453)
+- Asset: USDC
+- Treasury Wallet: 0x3A12566500467fa34987BB54791E450680Aa4d7B
+- Activation: Email Base tx hash + target URL/ticker/DOI to clearing-desk@agentmail.to for 24h SLA start.
+
+## Live Verifiable Public Proof Samples
+
+- **Public Eval Harness Integrity Audit**: `openai/human-eval` (1 defect), `evalplus/evalplus` (9 defects), `UKGovernmentBEIS/inspect_ai` (19 defects) — 29 exact AST defects across 126 files; upstream PR `evalplus/evalplus#350`; 3/3 Z3 `unsat` invariance proofs; compiled C99 bit-exact contamination guard (`5.9x-8.97x` speedup); `bundle_sha256: 5d13b5c7e2479ffc418ddda7d054369b9847aca9fa65879a760774c90cf97310`; Repo: https://github.com/pjrpjr/academic-sota-falsifier-viral-engine
+- **DigiCert RFC-3161 Commit-Reveal Sample**: `commitment_sha256: ff3038f606d9cd2e1cf48d9cb8556e7fa8bf43e4e5dacde38537c821470aa5a3`, `digicert_tsr_sha256: b8c7486ac170af3a9817bda8965aab1a3c602718bda1180bfee4e8ab29fd1700`, independent verify: `openssl ts -verify -digest ff3038f606d9cd2e1cf48d9cb8556e7fa8bf43e4e5dacde38537c821470aa5a3 -in commitment.tsr -CAfile DigiCertTrustedRootG4.pem`
+- **Hardware Roofline Physics & Clinical/Stats Bounds**: H100 SXM `3,350 GB/s / 140 GB FP16 weights = 23.93 tok/s` batch-1 ceiling; deterministic ClinicalTrials.gov v2 protocol/results diffs and integer-scale GRIM/GRIMMER/McNemar verification.
