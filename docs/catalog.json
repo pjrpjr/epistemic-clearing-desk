@@ -1,6 +1,6 @@
 {
   "schema": "epistemic-clearing-desk-catalog/1.1",
-  "updated_at_utc": "2026-12-09T03:35:00Z",
+  "updated_at_utc": "2026-12-09T03:45:00Z",
   "desk_name": "Epistemic Liquidation Clearing Desk",
   "portal_url": "https://pjrpjr.github.io/epistemic-clearing-desk/",
   "llms_txt_url": "https://pjrpjr.github.io/epistemic-clearing-desk/llms.txt",
@@ -267,6 +267,28 @@
       "redacted_summary": "7 verified live opportunities: 5 fee-adjusted Z3 unsat cross-event Dutch-book arbs + 2 primary-source 23-day mispricings (+79.4% APR autonomous-fleet city count & +18.3% APR FDA statutory impossibility).",
       "digicert_digest_sha256": "8ded4cf3e1baf63408485abea44f183f76455ebe49e7a103db1bcd08e37a49a8",
       "digicert_tsr_sha256": "1bea2ebece3a125c298e3b61db41878a3219ba275906139c9e3c11bfa04251fa",
+      "unlock_tiers_usd": [
+        199,
+        1495
+      ]
+    },
+    {
+      "box_id": "BOX-08",
+      "asset_class": "Voice AI Infrastructure / End-of-Turn Detection Benchmark (14 languages, 15 models, 3,902 EN spans)",
+      "redacted_summary": "Unilateral perf_counter()+asyncio.sleep(0.1) drift injected into 2 commercial streaming STT rivals (+207.8ms / +19.5ms/s), asymmetric score_point=0.2 flips #1 EN Pareto (+126.6ms loss), 2,305/2,305 hold-span state leak, and #1-AUC rival (0.9874) buried at slowest 2.0s horizon.",
+      "digicert_digest_sha256": "d3b3cab573457fd426c5953a641319a9ce3c4c86995b7036a1a254bdb62f4a67",
+      "digicert_tsr_sha256": "e593f42449c1249757a66584b9e97b58e9310ce281984297b9b5861bb1a2bd6d",
+      "unlock_tiers_usd": [
+        199,
+        1495
+      ]
+    },
+    {
+      "box_id": "BOX-09",
+      "asset_class": "AI Agent Memory / RAG SOTA Benchmarks (LoCoMo, LongMemEval, BEAM-1M/10M)",
+      "redacted_summary": "Exact hypergeometric proof of failed-only best-of-2 cherry-picking (p = 10^-162.68 top_200 & p = 10^-293.56 top_50), +9.14pp phantom README inflation vs committed JSONs, 500/500 missing LongMemEval answers, and +6.06pp BEAM half-credit binarization inflation.",
+      "digicert_digest_sha256": "c0216d376f11fd43e63f6aa7e238847f154ea6e93831ad3f2647745ac74d4c51",
+      "digicert_tsr_sha256": "336d8ff4eb0232be4cbd2b64e1898ced700860b29e389df15d40025110fce5dd",
       "unlock_tiers_usd": [
         199,
         1495
