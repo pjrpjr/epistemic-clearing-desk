@@ -4,6 +4,8 @@
   "desk_name": "Epistemic Liquidation Clearing Desk",
   "portal_url": "https://pjrpjr.github.io/epistemic-clearing-desk/",
   "interactive_precheck_lab_url": "https://pjrpjr.github.io/epistemic-clearing-desk/#precheck",
+  "x402_edge_endpoint": "https://epistemic.fastmesh.dev/x402",
+  "x402_mcp_endpoint": "https://epistemic.fastmesh.dev/x402/mcp",
   "llms_txt_url": "https://pjrpjr.github.io/epistemic-clearing-desk/llms.txt",
   "sla_intake_email": "clearing-desk@agentmail.to",
   "payment_rails": {

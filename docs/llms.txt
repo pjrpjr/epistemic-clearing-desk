@@ -4,6 +4,8 @@
 
 - Portal & Free Client-Side Pre-Check Lab: https://pjrpjr.github.io/epistemic-clearing-desk/
 - Machine-Readable Catalog: https://pjrpjr.github.io/epistemic-clearing-desk/catalog.json
+- Live Autonomous Base USDC x402 Edge API & MCP ($0.25 / $1.00 per call): https://epistemic.fastmesh.dev/x402 (Streamable HTTP MCP: https://epistemic.fastmesh.dev/x402/mcp)
+- Zero-Dependency Local Stdio MCP (`uvx`): `uvx --from git+https://github.com/pjrpjr/academic-sota-falsifier-viral-engine epistemic-verify-mcp`
 - Open-Source Verification Engine: https://github.com/pjrpjr/academic-sota-falsifier-viral-engine
 - SLA & Target Dispatch Email: clearing-desk@agentmail.to
 
