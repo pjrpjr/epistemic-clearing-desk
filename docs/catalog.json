@@ -1,6 +1,6 @@
 {
   "schema": "epistemic-clearing-desk-catalog/1.1",
-  "updated_at_utc": "2026-12-09T03:45:00Z",
+  "updated_at_utc": "2026-12-09T07:48:00Z",
   "desk_name": "Epistemic Liquidation Clearing Desk",
   "portal_url": "https://pjrpjr.github.io/epistemic-clearing-desk/",
   "llms_txt_url": "https://pjrpjr.github.io/epistemic-clearing-desk/llms.txt",
@@ -292,6 +292,51 @@
       "unlock_tiers_usd": [
         199,
         1495
+      ]
+    },
+    {
+      "box_id": "BOX-10",
+      "asset_class": "US Nasdaq Mega-Cap AI GPU Neocloud ($24.31B MCap, $3.46B/day ADV)",
+      "digicert_digest_sha256": "8d5f0c70708f5de7ec5a7a3a6ab3d764ce5511cffe5c897dcfdcd220271c505b",
+      "unlock_tiers_usd": [
+        1495,
+        4950
+      ]
+    },
+    {
+      "box_id": "BOX-11",
+      "asset_class": "US NYSE Mega-Cap Quantum Computing ($14.03B MCap, $869M/day ADV)",
+      "digicert_digest_sha256": "a59b6589a4115bb119d8e0d7e91d8746e665d581605e8e4ba5deeef1fe79c60e",
+      "unlock_tiers_usd": [
+        1495,
+        4950
+      ]
+    },
+    {
+      "box_id": "BOX-12",
+      "asset_class": "US Nasdaq Recent-IPO Biotech ($752.7M MCap, 81d Binary PDUFA)",
+      "digicert_digest_sha256": "9a138a92c0b0a0a726c5fedd4141ddefdd9fde4e35fb786c16c2acd2f336fccd",
+      "unlock_tiers_usd": [
+        1495,
+        4950
+      ]
+    },
+    {
+      "box_id": "BOX-13",
+      "asset_class": "Mega-FDV Liquid AI Payment Token ($4.16B FDV, $182.8M/day Binance/OKX/Bybit Perp Vol)",
+      "digicert_digest_sha256": "c10241addca49872d3593c5a99f2e20b0df34ba6cef35998c744dcf97f1b7f99",
+      "unlock_tiers_usd": [
+        1495,
+        4950
+      ]
+    },
+    {
+      "box_id": "BOX-14",
+      "asset_class": "High-FDV Liquid AI Protocol Token ($817.6M FDV, EU MiCA + Binance/OKX/Bybit Perps)",
+      "digicert_digest_sha256": "d7ec50c7ec0d165c36614c58c5192c32c6ee21bf9452f7c25b58bc265855f177",
+      "unlock_tiers_usd": [
+        1495,
+        4950
       ]
     }
   ]
