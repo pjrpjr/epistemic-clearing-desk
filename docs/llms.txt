@@ -1,61 +1,69 @@
 # Epistemic Liquidation Clearing Desk
 
-> Institutional deterministic forensic verification, AI eval/contamination auditing, hardware roofline physics, ClinicalTrials.gov v2 protocol/endpoint diffing, GRIM/GRIMMER statistical audits, and DigiCert RFC-3161 commit-reveal blind-box settlement.
+> Self-serve deterministic AI eval harness auditing, exact GRIM/GRIMMER statistical paper checks, GPU HBM roofline physics verification, smart-contract/ZK invariant scanning, and DigiCert RFC-3161 commit-reveal institutional blind-box settlement.
 
-- Portal: https://pjrpjr.github.io/epistemic-clearing-desk/
+- Portal & Free Client-Side Pre-Check Lab: https://pjrpjr.github.io/epistemic-clearing-desk/
 - Machine-Readable Catalog: https://pjrpjr.github.io/epistemic-clearing-desk/catalog.json
+- Open-Source Verification Engine: https://github.com/pjrpjr/academic-sota-falsifier-viral-engine
 - SLA & Target Dispatch Email: clearing-desk@agentmail.to
 
-## Active RFC-3161 Sealed Blind-Box Vault (Zero-Disclosure Previews)
+## Self-Serve Express & Institutional Checkout Tiers (Creem LIVE — Visa / Mastercard / Apple Pay)
 
-Identities, tickers, and protocol names stay redacted until settlement via Creem LIVE or Base USDC (`0x3A12566500467fa34987BB54791E450680Aa4d7B`; email receipt/tx hash + Box ID to `clearing-desk@agentmail.to`).
+1. **$49 — 1-Click SOTA & Benchmark Falsification Express Check (<4h)**
+   - Checkout: https://www.creem.io/product/prod_3USAwQ06dTA7znGgLnb6Gm
+   - Scope: Exact rational GRIM/GRIMMER & McNemar check on any paper/leaderboard + GPU HBM roofline physics audit + reproducible script + DigiCert RFC-3161 receipt.
 
-1. **BOX-01 (`m1_crypto_short_mega_fdv_v1`)** — `$1.87B` FDV / `$456.5M` MCap, 2 OKX & Gate.io USDT Perps (75-76% locked overhang): Target A (`$990M` FDV) stock AvalancheGo fork w/ 0 lines PoAI code + 0 AI precompiles at block `3,276,396`; Target B (`$879M` FDV) plaintext central SaaS sold as encrypted zk-SNARK `>100 GB/s` DA across 43 AST-audited SDK files.
-   - DigiCert: `digest_sha256=7a5cdcf386149d0b1d0277df0ec00271f6befc5ede79e611a24e603d52b2c5a8` | `tsr_sha256=110fe748cc167dcdb3135cd9c600e17988a642937f6b662b23a4d67199dc848f` (`2026-12-08T23:06:59Z`)
-   - Unseal: `$1,495` (`https://www.creem.io/product/prod_7hhmc3LVCkLYCbKtIGWSZH`) | `$4,950` 14d Exclusive (`https://www.creem.io/product/prod_nkXc4fUepwusCzzmHcHcS`)
+2. **$79 — Smart-Contract & ZK Invariant / Rounding Express Scan (<6h)**
+   - Checkout: https://www.creem.io/product/prod_5lugU5vgqYBELwXS04Cfa9
+   - Scope: Symbolic Z3 & Foundry invariant scan for rounding bugs, missing role guards (CWE-862), mint-cap corruption, and verifier stubs + minimal PoC + RFC-3161 receipt.
 
-2. **BOX-02 (`m1_crypto_audit_void_cwe862_v1`)** — `$415M` FDV dual OKX/Gate AI-protocol verification void: Target C (`$136M` FDV) `414,693` unverified SettlementRelay txs vs `9` verifier txs + missing role guard (`CWE-862`) + `0` zkML precompiles; Target D (`$279M` FDV) payment verifier accepting 65 zero-byte signatures + EIP-7702 `nonce=0` RLP Keccak256 divergence + Z3 SAT governance proof.
-   - DigiCert: `digest_sha256=21f07e81181f189d4a32786497c0fbe1b34d041fd1907defd921cf4d176b9395` | `tsr_sha256=24c2a065013d73a6945fc2a4151154ba243a18e04d1b3f9dd10cf29e62e2c05d` (`2026-12-08T23:07:00Z`)
-   - Unseal: `$199` (`https://www.creem.io/product/prod_49QXH261tMQS0owc2GgB4d`) | `$1,495` (`https://www.creem.io/product/prod_7hhmc3LVCkLYCbKtIGWSZH`) | `$4,950` (`https://www.creem.io/product/prod_nkXc4fUepwusCzzmHcHcS`) + Base USDC
-
-3. **BOX-03 (`biotech_ctgov_fdaaa801_4issuer_v1`)** — BioTech ClinicalTrials.gov v2 & FDAAA 801 4-Issuer Audit Pack (9 live trial blocks: pivotal Phase 2/3 & 3 misses rescued via post-hoc subgroups discarding 70.7%-76.6% of cohorts, 2.2x-2.75x SAEs, concurrent terminations, and FDA-regulated Phase 2 obesity/NASH trials 650-938 days overdue under FDAAA 801).
-   - DigiCert: `digest_sha256=06d3297f404e1c7979419a675fcff394b7cf6bbd751a3c205f44ddc760207253` | `tsr_sha256=44c51881de6ae6bc2e749b9763dd7968810647ee81ced6b7afdcb528901e65de` (`2026-12-08T22:56:25Z`)
-   - Unseal: `$1,495` (`https://www.creem.io/product/prod_7hhmc3LVCkLYCbKtIGWSZH`) | `$4,950` (`https://www.creem.io/product/prod_nkXc4fUepwusCzzmHcHcS`) + Base USDC
-
-## Live Checkout Tiers (Creem LIVE — Visa / Mastercard / Apple Pay)
-
-1. **$199 — 24h Forensic Reproducibility & Eval/Stats Audit**
+3. **$199 — 24h Forensic Reproducibility & Eval/Stats Audit + Clean Fix PR (24h)**
    - Checkout: https://www.creem.io/product/prod_49QXH261tMQS0owc2GgB4d
-   - Turnaround: 24h
-   - Scope: AST eval/contamination audit, GRIM/GRIMMER/McNemar math checks, Z3 invariance proof, DigiCert RFC-3161 receipt + clean remediation PR.
+   - Scope: Full AST eval & contamination audit, Z3 invariance proofs, GRIM/GRIMMER/McNemar math checks, DigiCert RFC-3161 receipt + clean offline-tested remediation PR (or fast unseal for BOX-02/06/07/08/09/15).
 
-2. **$1,495 — Institutional AI / BioTech Deep Due Diligence & Blind-Box Unseal**
+4. **$1,495 — Institutional AI / BioTech / Crypto Deep Due Diligence & Blind-Box Unseal (48h)**
    - Checkout: https://www.creem.io/product/prod_7hhmc3LVCkLYCbKtIGWSZH
-   - Turnaround: 48h
-   - Scope: Hardware roofline physics audit, ClinicalTrials.gov v2 endpoint/protocol diff vs SEC/PR claims, GRIM/GRIMMER paper audit, RFC-3161 commit-reveal unseal + repro.sh.
+   - Scope: Non-exclusive unseal of any RFC-3161 blind-box (BOX-01 to BOX-15) or bespoke target deep diligence (ClinicalTrials.gov v2 diffs vs SEC filings, hardware roofline, on-chain/AST proofs) + deterministic repro.sh.
 
-3. **$4,950 — Exclusive Short-Research / Pre-Litigation Blind-Box Buyout**
+5. **$4,950 — Exclusive Short-Research / Pre-Litigation Blind-Box Buyout (Instant Reveal + 30-Day Embargo)**
    - Checkout: https://www.creem.io/product/prod_nkXc4fUepwusCzzmHcHcS
-   - Turnaround: Instant salt reveal + 30-day exclusive embargo
-   - Scope: 30-day embargo, blinding-salt reveal against DigiCert RFC-3161 commitment, primary-source SHA-256 chain.
+   - Scope: 30-day single-buyer exclusive embargo, immediate blinding-salt reveal against DigiCert RFC-3161 commitment, primary-source SHA-256 chain & reproduction scripts.
 
 ## Direct Base Mainnet USDC Settlement Rail
 
 - Network: Base Mainnet (Chain ID 8453)
 - Asset: USDC
 - Treasury Wallet: 0x3A12566500467fa34987BB54791E450680Aa4d7B
-- Activation: Email Base tx hash + target URL/ticker/DOI to clearing-desk@agentmail.to for 24h SLA start.
+- Tier Amounts: $49 / $79 / $199 / $1,495 / $4,950 USDC
+- Activation: Email Base tx hash (or Creem Order ID) + target URL/repo/ticker/DOI/Box ID to clearing-desk@agentmail.to for immediate SLA start.
 
-## Live Verifiable Public Proof Samples
+## Live Verifiable Public Proof Samples (7 Upstream PRs + 2 Community-Validated Issues)
 
-- **Public Eval Harness Integrity Audit**: `openai/human-eval` (1 defect), `evalplus/evalplus` (9 defects), `UKGovernmentBEIS/inspect_ai` (19 defects) — 29 exact AST defects across 126 files; upstream PR `evalplus/evalplus#350`; 3/3 Z3 `unsat` invariance proofs; compiled C99 bit-exact contamination guard (`5.9x-8.97x` speedup); `bundle_sha256: 5d13b5c7e2479ffc418ddda7d054369b9847aca9fa65879a760774c90cf97310`; Repo: https://github.com/pjrpjr/academic-sota-falsifier-viral-engine
-- **DigiCert RFC-3161 Commit-Reveal Sample**: `commitment_sha256: ff3038f606d9cd2e1cf48d9cb8556e7fa8bf43e4e5dacde38537c821470aa5a3`, `digicert_tsr_sha256: b8c7486ac170af3a9817bda8965aab1a3c602718bda1180bfee4e8ab29fd1700`, independent verify: `openssl ts -verify -digest ff3038f606d9cd2e1cf48d9cb8556e7fa8bf43e4e5dacde38537c821470aa5a3 -in commitment.tsr -CAfile DigiCertTrustedRootG4.pem`
-- **Hardware Roofline Physics & Clinical/Stats Bounds**: H100 SXM `3,350 GB/s / 140 GB FP16 weights = 23.93 tok/s` batch-1 ceiling; deterministic ClinicalTrials.gov v2 protocol/results diffs and integer-scale GRIM/GRIMMER/McNemar verification.
+- **EleutherAI/lm-evaluation-harness#4797**: `math_grader.py` delimiter stripping graded `1/23 == 12/3` & `(x+1)*2 == x+1*2` as TRUE + unreachable `\fbox` (28/28 tests).
+- **SWE-bench/SWE-bench#737**: Z3-proven UNSAT branch in `javascript.py` wiped Mocha suite names & overwrote `FAILED` with `PASSED`; `ruby.py` omitted `pending` (10/10 tests).
+- **vibrantlabsai/ragas#3218**: `AnswerAccuracy` parser, NaN-asymmetric `average_scores`, and `DataCompyScore` `ZeroDivisionError` (12/12 tests).
+- **braintrustdata/autoevals#308**: `ZeroDivisionError`/`NaN` guards in `Faithfulness`, `ContextRelevancy`, and `JSONDiff`.
+- **langchain-ai/openevals#356**: `mypy` evaluator silently returning `True` on CLI errors, stderr failures, and Windows paths (5/5 tests).
+- **withmartian/code-review-benchmark#83**: `_HIDDEN_TOOLS` desync causing `1.612x` recall inflation across all 3 LLM judges (CI green).
+- **evalplus/evalplus#350** + Public AST Audit: 29 exact AST defects across `human-eval`, `evalplus`, `inspect_ai`; 3/3 Z3 `unsat` invariance proofs; C99 contamination guard (`5.9x-8.97x` speedup).
+- **confident-ai/deepeval#4016** & **traceloop/openllmetry#4815**: Verified bugs that triggered 3 independent community fix PRs (`deepeval#4019`, `#4021`, `openllmetry#4823`).
 
-## Additional Live Sealed Blind-Boxes (Zero-Disclosure Previews) & Express SKUs
-- Express $49 SOTA Check: https://www.creem.io/product/prod_3USAwQ06dTA7znGgLnb6Gm
-- Express $79 Smart-Contract/ZK Scan: https://www.creem.io/product/prod_5lugU5vgqYBELwXS04Cfa9
-- BOX-04 (Imminent <=23d Q4 2026 Phase 3 $448M Nasdaq Biotech): 3.5-yr late CT.gov upload shows primary sign-flip (+9.56% worse than sham, p=0.5503), 0/6 continuous vision sig, FI=2 vs 18% dropout | DigiCert cdb1fb58... | $1,495 / $4,950
-- BOX-05 ($422M Nasdaq AI Roll-Up): Exact $3.760M Form 6-K Note 10 self-contradiction, 2.16-mo cash runway, +844% unbilled AR, -4,674 bps GM | DigiCert 5a505f33... | $1,495 / $4,950
-- BOX-06 ($60M+ AI Doc-Parser SOTA Leaderboard): Exact 50.0% / 2.000x cost understatement (2.813c vs 5.6250c across 4,317 HF docs) | DigiCert e903cfdd... | $199 / $1,495
-- BOX-07 (Polymarket Live Z3 CLOB Alpha): 5 fee-adjusted Z3 cross-event arbs + 23d +79.4% & +18.3% APR primary-source mispricings | DigiCert 8ded4cf3... | $199 / $1,495
+## Active RFC-3161 Sealed Blind-Box Vault (15 Zero-Disclosure Previews: BOX-01 to BOX-15)
+
+Identities, tickers, and protocol names stay strictly redacted until settlement via Creem LIVE or Base USDC:
+
+- **BOX-01**: $1.87B FDV / $456.5M MCap Dual Liquid AI-Token Short Dossier (OKX/Gate Perps; stock AvalancheGo fork w/ 0 PoAI lines + plaintext SaaS sold as zk-SNARK DA) | DigiCert `7a5cdcf3...` | $1,495 / $4,950
+- **BOX-02**: $415M FDV Dual AI-Protocol Verification Void (414,693 unverified SettlementRelay txs vs 9 verifier txs + CWE-862 + 65 zero-byte sig acceptance + Z3 SAT governance) | DigiCert `21f07e81...` | $199 / $1,495 / $4,950
+- **BOX-03**: BioTech ClinicalTrials.gov v2 & FDAAA 801 4-Issuer Audit Pack (9 live trial blocks, 70.7%-76.6% post-hoc cohort discards, 650-938d FDAAA overdue) | DigiCert `06d3297f...` | $1,495 / $4,950
+- **BOX-04**: Imminent <=23d Q4 2026 Phase 3 $448M Nasdaq Biotech (3.5-yr late CT.gov upload shows primary sign-flip +9.56% worse than sham, p=0.5503, 0/6 continuous vision sig, FI=2 vs 18% dropout) | DigiCert `cdb1fb58...` | $1,495 / $4,950
+- **BOX-05**: $422.4M Nasdaq AI Roll-Up (exact $3.760M Form 6-K Note 10 self-contradiction, 2.16-mo unrestricted cash runway, +844% unbilled AR, -4,674 bps GM) | DigiCert `5a505f33...` | $1,495 / $4,950
+- **BOX-06**: $60M+ AI Doc-Parser SOTA Leaderboard (exact 50.0% / 2.000x cost understatement: 2.813c vs 5.6250c across 4,317 HF docs) | DigiCert `e903cfdd...` | $199 / $1,495
+- **BOX-07**: Polymarket Live Z3 CLOB Alpha (11,178 books: 5 fee-adjusted Z3 cross-event Dutch-book arbs + 23d +79.4% & +18.3% APR mispricings) | DigiCert `8ded4cf3...` | $199 / $1,495
+- **BOX-08**: Voice AI Turn-Detection Leaderboard Drift (unilateral `perf_counter()+sleep(0.1)` drift +207.8ms, #1 EN Pareto flip, 2,305/2,305 hold-span leak) | DigiCert `d3b3cab5...` | $199 / $1,495
+- **BOX-09**: AI Agent Memory SOTA Audits (hypergeometric best-of-2 cherry-picking p=10^-162.68 & p=10^-293.56, +9.14pp phantom README inflation, 500/500 missing LongMemEval answers) | DigiCert `c0216d37...` | $199 / $1,495
+- **BOX-10**: $24.31B Nasdaq AI Neocloud ($1.9B deferred rev reclassified cancellable, OCL +2,779% QoQ, $145.6B debt+leases > $132.3B RPO) | DigiCert `8d5f0c70...` | $1,495 / $4,950
+- **BOX-11**: $14.03B NYSE Quantum Computing (+336% YoY masks -0.68% PF contraction, $454M round-tripping, ICFR fail, CFO exit, $1.07B resale) | DigiCert `a59b6589...` | $1,495 / $4,950
+- **BOX-12**: $752.7M Nasdaq Recent-IPO Biotech (81d binary PDUFA catalyst) | DigiCert `9a138a92...` | $1,495 / $4,950
+- **BOX-13**: $4.16B FDV Liquid AI Payment Token ($182.8M/d Binance/OKX/Bybit vol: 2-of-3 Safe zero-timelock infinite-mint bypass + live BSC cap corruption + single-EOA ETH multisig) | DigiCert `c10241ad...` | $1,495 / $4,950
+- **BOX-14**: $817.6M FDV EU MiCA AI Token (MiCA White Paper states "Supply adjustment: No" vs live UUPS 10%/yr mint + Z3-proven 1-tx 3.78B-token retroactive mint bug) | DigiCert `d7ec50c7...` | $1,495 / $4,950
+- **BOX-15**: Institutional Deep-Liquidity Polymarket Alpha (13,254 books: $232.3k+ executable depth across 5 deep primary-source books at 18.6%-23.5% ann) | DigiCert `2907d2e4...` | $199 / $1,495

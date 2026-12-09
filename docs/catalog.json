@@ -1,8 +1,9 @@
 {
-  "schema": "epistemic-clearing-desk-catalog/1.1",
-  "updated_at_utc": "2026-12-09T07:48:00Z",
+  "schema": "epistemic-clearing-desk-catalog/1.2",
+  "updated_at_utc": "2026-12-09T21:14:00Z",
   "desk_name": "Epistemic Liquidation Clearing Desk",
   "portal_url": "https://pjrpjr.github.io/epistemic-clearing-desk/",
+  "interactive_precheck_lab_url": "https://pjrpjr.github.io/epistemic-clearing-desk/#precheck",
   "llms_txt_url": "https://pjrpjr.github.io/epistemic-clearing-desk/llms.txt",
   "sla_intake_email": "clearing-desk@agentmail.to",
   "payment_rails": {

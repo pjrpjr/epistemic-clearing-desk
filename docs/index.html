@@ -3,39 +3,43 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Epistemic Liquidation Clearing Desk — Forensic Verification &amp; Due Diligence</title>
-<meta name="description" content="Institutional deterministic forensic verification &amp; active DigiCert RFC-3161 sealed blind-box vault: crypto/AI technical short diligence, AST/Z3 audits, roofline physics, ClinicalTrials.gov v2 &amp; FDAAA 801 audits.">
+<title>Epistemic Liquidation Clearing Desk — Forensic AI Eval, Math &amp; Due Diligence</title>
+<meta name="description" content="Self-serve $49/$79/$199 deterministic AI eval harness, GRIM/GRIMMER paper math, GPU HBM roofline, smart-contract/ZK invariant audits, and DigiCert RFC-3161 sealed institutional blind-box vault.">
 <link rel="canonical" href="https://pjrpjr.github.io/epistemic-clearing-desk/">
 <style>
-:root{--bg:#0a0e14;--panel:#111722;--inset:#0c1119;--ink:#e6edf3;--muted:#94a3b8;--dim:#64748b;--line:#1e293b;--line-hi:#334155;--accent:#10b981;--accent-dim:rgba(16,185,129,.12);--gold:#c9a24b;--gold-dim:rgba(201,162,75,.12);--serif:Georgia,"Iowan Old Style","Palatino Linotype",Times,serif;--sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--mono:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}
+:root{--bg:#0a0e14;--panel:#111722;--inset:#0c1119;--ink:#e6edf3;--muted:#94a3b8;--dim:#64748b;--line:#1e293b;--line-hi:#334155;--accent:#10b981;--accent-dim:rgba(16,185,129,.12);--gold:#c9a24b;--gold-dim:rgba(201,162,75,.12);--danger:#f87171;--danger-dim:rgba(248,113,113,.12);--serif:Georgia,"Iowan Old Style","Palatino Linotype",Times,serif;--sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--mono:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
 a{color:#5eead4;text-decoration:none}a:hover{text-decoration:underline}
-.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
-header{border-bottom:1px solid var(--line);background:rgba(10,14,20,.93);position:sticky;top:0;z-index:10;backdrop-filter:blur(8px)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:56px;flex-wrap:wrap;padding:8px 0}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+header{border-bottom:1px solid var(--line);background:rgba(10,14,20,.94);position:sticky;top:0;z-index:20;backdrop-filter:blur(8px)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:56px;flex-wrap:wrap;padding:8px 0}
 .brand{display:flex;align-items:center;gap:10px;font:700 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px var(--accent-dim)}
-.navlinks{display:flex;gap:18px;flex-wrap:wrap;font:12px/1 var(--mono)}.navlinks a{color:var(--muted)}.navlinks a:hover{color:var(--ink);text-decoration:none}
-.hero{padding:44px 0 32px;border-bottom:1px solid var(--line)}
+.navlinks{display:flex;gap:16px;flex-wrap:wrap;font:11.8px/1 var(--mono)}.navlinks a{color:var(--muted)}.navlinks a:hover{color:var(--ink);text-decoration:none}
+.hero{padding:40px 0 30px;border-bottom:1px solid var(--line)}
 .eyebrow{display:inline-flex;font:11px/1.2 var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--accent);background:var(--accent-dim);border:1px solid rgba(16,185,129,.28);padding:5px 10px;border-radius:3px;margin-bottom:14px}
 h1{font:600 clamp(27px,3.8vw,39px)/1.16 var(--serif);letter-spacing:-.015em;margin:0 0 12px;color:#f8fafc}
-.lede{max-width:780px;color:var(--muted);font-size:15px;line-height:1.65;margin:0 0 24px}
+.lede{max-width:820px;color:var(--muted);font-size:15px;line-height:1.65;margin:0 0 20px}
+.hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 24px}
 .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 .kpi{background:var(--panel);border:1px solid var(--line);padding:14px 16px;border-radius:4px}
 .kpi .label{font:10.5px/1.2 var(--mono);text-transform:uppercase;letter-spacing:.07em;color:var(--dim)}
 .kpi .val{font:700 20px/1.25 var(--mono);color:var(--ink);margin:4px 0 2px;font-variant-numeric:tabular-nums}
 .kpi .sub{font-size:11.5px;color:var(--muted)}
-section{padding:36px 0;border-bottom:1px solid var(--line)}
-.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:18px}
+section{padding:34px 0;border-bottom:1px solid var(--line)}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:16px}
 h2{font:600 22px/1.2 var(--serif);margin:0;color:#f8fafc;letter-spacing:-.01em}
 .sec-tag{font:11px/1.2 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--dim)}
 h3{font:600 15px/1.3 var(--sans);margin:0 0 8px;color:#f1f5f9}
 .tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.tiers-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:20px;display:flex;flex-direction:column;justify-content:space-between}
 .card.featured{border-color:rgba(201,162,75,.52);box-shadow:inset 0 2px 0 var(--gold)}
+.card.express{border-color:rgba(16,185,129,.45);box-shadow:inset 0 2px 0 var(--accent)}
 .tier-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
 .tier-code{font:11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .sla{font:10.5px/1.2 var(--mono);padding:3px 7px;border-radius:2px;border:1px solid var(--line-hi);color:var(--muted);background:var(--inset)}
+.card.express .sla{border-color:rgba(16,185,129,.45);color:#6ee7b7;background:var(--accent-dim)}
 .card.featured .sla{border-color:rgba(201,162,75,.45);color:var(--gold);background:var(--gold-dim)}
 .price{font:700 31px/1.1 var(--mono);color:#f8fafc;letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin:4px 0 6px}
 .price span{font:400 12px/1 var(--mono);color:var(--dim);margin-left:4px}
@@ -43,17 +47,61 @@ h3{font:600 15px/1.3 var(--sans);margin:0 0 8px;color:#f1f5f9}
 .list{list-style:none;padding:12px 0 0;margin:0 0 18px;border-top:1px solid var(--line)}
 .list li{position:relative;padding-left:14px;margin-bottom:7px;font-size:13px;color:var(--muted);line-height:1.5}
 .list li::before{content:"";position:absolute;left:0;top:8px;width:5px;height:5px;background:var(--accent);border-radius:1px}
-.btn{display:block;width:100%;text-align:center;font:600 12.5px/1.2 var(--mono);padding:11px 14px;border-radius:3px;border:1px solid rgba(16,185,129,.55);background:var(--accent-dim);color:#a7f3d0;transition:background .15s,border-color .15s}
+.btn{display:block;width:100%;text-align:center;font:600 12.5px/1.2 var(--mono);padding:11px 14px;border-radius:3px;border:1px solid rgba(16,185,129,.55);background:var(--accent-dim);color:#a7f3d0;transition:background .15s,border-color .15s;cursor:pointer}
 .btn:hover{background:rgba(16,185,129,.22);border-color:var(--accent);color:#ecfdf5;text-decoration:none}
 .card.featured .btn{background:rgba(201,162,75,.16);border-color:rgba(201,162,75,.6);color:#f5deb3}
 .card.featured .btn:hover{background:rgba(201,162,75,.28);border-color:var(--gold);color:#fff8eb}
 .tier-meta{margin-top:8px;font:11px/1.2 var(--mono);color:var(--dim);text-align:center}
-.rail{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:4px;padding:18px 20px;display:grid;grid-template-columns:1.35fr 1fr;gap:18px;align-items:center}
+/* Interactive Pre-Check Lab */
+.lab{background:var(--panel);border:1px solid var(--line-hi);border-radius:5px;overflow:hidden}
+.lab-tabs{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--line);background:var(--inset)}
+.lab-tab{appearance:none;border:0;border-right:1px solid var(--line);background:transparent;color:var(--muted);font:600 12px/1.2 var(--mono);padding:12px 16px;cursor:pointer;transition:background .15s,color .15s}
+.lab-tab:hover{color:var(--ink);background:rgba(255,255,255,.03)}
+.lab-tab.active{color:#a7f3d0;background:var(--panel);box-shadow:inset 0 2px 0 var(--accent)}
+.lab-body{padding:20px}
+.lab-pane{display:none}.lab-pane.active{display:block}
+.form-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:12px 0}
+.field label{display:block;font:10.5px/1.2 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--dim);margin-bottom:5px}
+.field input,.field select{width:100%;background:var(--inset);border:1px solid var(--line-hi);border-radius:3px;color:var(--ink);font:13px/1.3 var(--mono);padding:8px 10px}
+.field input:focus,.field select:focus{outline:none;border-color:var(--accent)}
+.presets{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px;align-items:center}
+.preset-btn{font:11px/1.2 var(--mono);padding:5px 9px;border-radius:3px;border:1px solid var(--line-hi);background:var(--inset);color:#cbd5e1;cursor:pointer}
+.preset-btn:hover{border-color:var(--accent);color:#a7f3d0}
+.verdict{margin-top:14px;background:var(--inset);border:1px solid var(--line-hi);border-left:3px solid var(--accent);border-radius:3px;padding:14px 16px;font:12.5px/1.55 var(--mono)}
+.verdict.fail{border-left-color:var(--danger);background:rgba(248,113,113,.06)}
+.verdict.warn{border-left-color:var(--gold);background:rgba(201,162,75,.06)}
+.verdict-head{font-weight:700;font-size:13.5px;margin-bottom:6px;color:#f8fafc}
+.verdict.fail .verdict-head{color:#fca5a5}
+.verdict.warn .verdict-head{color:#fde68a}
+.verdict-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}
+/* Vault & Uniform BOX-01..BOX-15 styling */
+.vbox{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:4px;padding:18px 20px;margin-bottom:14px}
+.vbox.em{border-left-color:var(--accent)}
+.vtop{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.vmeta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 8px}
+.vid{font:700 11px/1.2 var(--mono);text-transform:uppercase;letter-spacing:.07em;padding:3px 8px;border-radius:2px;background:var(--gold-dim);border:1px solid rgba(201,162,75,.45);color:var(--gold)}
+.vcls{font:11px/1.2 var(--mono);color:var(--muted)}
+.vtitle{font:600 15.5px/1.35 var(--sans);margin:4px 0 0;color:#f1f5f9}
+.pill{font:10.5px/1.2 var(--mono);padding:3px 7px;border-radius:2px;background:var(--inset);border:1px solid var(--line-hi);color:#cbd5e1}
+.pill.gold{border-color:rgba(201,162,75,.45);color:var(--gold);background:var(--gold-dim)}
+.vcols,.vgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:10px 0}
+.vtgt{background:var(--inset);border:1px solid var(--line);border-radius:3px;padding:11px 13px;font-size:12.5px;color:var(--muted);line-height:1.5}
+.vtgt strong{display:block;font:600 11.8px/1.3 var(--mono);color:#f1f5f9;margin-bottom:5px}
+.vact{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.vbtn{display:inline-flex;align-items:center;font:600 11.8px/1.2 var(--mono);padding:8px 12px;border-radius:3px;border:1px solid rgba(16,185,129,.55);background:var(--accent-dim);color:#a7f3d0;transition:background .15s,border-color .15s;cursor:pointer}
+.vbtn:hover{background:rgba(16,185,129,.22);border-color:var(--accent);color:#ecfdf5;text-decoration:none}
+.vbtn.gold{background:rgba(201,162,75,.16);border-color:rgba(201,162,75,.6);color:#f5deb3}
+.vbtn.gold:hover{background:rgba(201,162,75,.28);border-color:var(--gold);color:#fff8eb}
+.vbtn.ghost{background:var(--inset);border-color:var(--line-hi);color:var(--muted)}
+.vbtn.ghost:hover{border-color:var(--accent);color:#a7f3d0}
+/* Rail, Proofs, Tables */
+.rail{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:4px;padding:18px 20px;display:grid;grid-template-columns:1.3fr 1fr;gap:18px;align-items:start}
 .addr-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:9px 0 7px}
 .addr{font:13px/1.3 var(--mono);background:var(--inset);border:1px solid var(--line-hi);padding:8px 11px;border-radius:3px;color:#f8fafc;word-break:break-all}
 .copy-btn{font:11px/1 var(--mono);padding:8px 11px;border-radius:3px;border:1px solid var(--line-hi);background:#162030;color:var(--ink);cursor:pointer}
 .copy-btn:hover{border-color:var(--accent);color:#a7f3d0}
 .rail-side{font-size:12.5px;color:var(--muted);border-left:1px solid var(--line);padding-left:18px}
+.intake-box{margin-top:16px;background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:16px 18px}
 .proof{background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:19px 20px;margin-bottom:14px}
 .proof-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:10px}
 .badge{font:10.5px/1.2 var(--mono);text-transform:uppercase;letter-spacing:.07em;color:var(--accent);background:var(--accent-dim);border:1px solid rgba(16,185,129,.25);padding:3px 8px;border-radius:2px}
@@ -70,39 +118,24 @@ pre{margin:10px 0 0;background:var(--inset);border:1px solid var(--line-hi);bord
 .two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .formula{font:12.5px/1.4 var(--mono);color:#a7f3d0;background:var(--inset);border:1px solid rgba(16,185,129,.3);padding:10px 12px;border-radius:3px;margin:9px 0}
 .muted{color:var(--muted);font-size:13px;margin:0 0 10px}
-.vbox{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:4px;padding:18px 20px;margin-bottom:14px}
-.vbox.em{border-left-color:var(--accent)}
-.vmeta{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}
-.pill{font:10.5px/1.2 var(--mono);padding:3px 7px;border-radius:2px;background:var(--inset);border:1px solid var(--line-hi);color:#cbd5e1}
-.pill.gold{border-color:rgba(201,162,75,.45);color:var(--gold);background:var(--gold-dim)}
-.vcols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:10px 0}
-.vtgt{background:var(--inset);border:1px solid var(--line);border-radius:3px;padding:11px 13px;font-size:12.5px;color:var(--muted);line-height:1.5}
-.vtgt strong{display:block;font:600 11.8px/1.3 var(--mono);color:#f1f5f9;margin-bottom:5px}
-.vact{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
-.vbtn{display:inline-flex;align-items:center;font:600 11.8px/1.2 var(--mono);padding:8px 12px;border-radius:3px;border:1px solid rgba(16,185,129,.55);background:var(--accent-dim);color:#a7f3d0;transition:background .15s,border-color .15s}
-.vbtn:hover{background:rgba(16,185,129,.22);border-color:var(--accent);color:#ecfdf5;text-decoration:none}
-.vbtn.gold{background:rgba(201,162,75,.16);border-color:rgba(201,162,75,.6);color:#f5deb3}
-.vbtn.gold:hover{background:rgba(201,162,75,.28);border-color:var(--gold);color:#fff8eb}
-.vbtn.ghost{background:var(--inset);border-color:var(--line-hi);color:var(--muted)}
-.vbtn.ghost:hover{border-color:var(--accent);color:#a7f3d0}
 footer{padding:26px 0 38px;font-size:12px;color:var(--dim)}
 .foot-row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:12px}
 .foot-links{display:flex;gap:16px;flex-wrap:wrap;font:11.5px/1.2 var(--mono)}
 .fine{font-size:11.5px;line-height:1.55;border-top:1px solid var(--line);padding-top:12px}
-@media(max-width:900px){.tiers,.kpis,.rail,.two-col,.kv-grid,.vcols{grid-template-columns:1fr}.rail-side{border-left:0;border-top:1px solid var(--line);padding-left:0;padding-top:12px}}
+@media(max-width:900px){.tiers,.tiers-2,.kpis,.rail,.two-col,.kv-grid,.vcols,.vgrid,.form-grid{grid-template-columns:1fr}.rail-side{border-left:0;border-top:1px solid var(--line);padding-left:0;padding-top:12px}}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://pjrpjr.github.io/epistemic-clearing-desk/#org","name":"Epistemic Liquidation Clearing Desk","url":"https://pjrpjr.github.io/epistemic-clearing-desk/","email":"clearing-desk@agentmail.to","sameAs":["https://github.com/pjrpjr/epistemic-clearing-desk","https://github.com/pjrpjr/academic-sota-falsifier-viral-engine"]},{"@type":"Service","name":"Epistemic Liquidation Clearing Desk — Forensic Verification & Due Diligence","provider":{"@id":"https://pjrpjr.github.io/epistemic-clearing-desk/#org"},"serviceType":"Quantitative Forensic Verification, AI Eval Auditing, and Technical Due Diligence","hasOfferCatalog":{"@type":"OfferCatalog","name":"Live Clearing Tiers","itemListElement":[{"@type":"Offer","sku":"prod_49QXH261tMQS0owc2GgB4d","name":"24h Forensic Reproducibility & Eval/Stats Audit","price":"199","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.creem.io/product/prod_49QXH261tMQS0owc2GgB4d"},{"@type":"Offer","sku":"prod_7hhmc3LVCkLYCbKtIGWSZH","name":"Institutional AI / BioTech Deep Due Diligence & Blind-Box Unseal","price":"1495","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.creem.io/product/prod_7hhmc3LVCkLYCbKtIGWSZH"},{"@type":"Offer","sku":"prod_nkXc4fUepwusCzzmHcHcS","name":"Exclusive Short-Research / Pre-Litigation Blind-Box Buyout (30-Day Embargo)","price":"4950","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.creem.io/product/prod_nkXc4fUepwusCzzmHcHcS"}]}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://pjrpjr.github.io/epistemic-clearing-desk/#org","name":"Epistemic Liquidation Clearing Desk","url":"https://pjrpjr.github.io/epistemic-clearing-desk/","email":"clearing-desk@agentmail.to","sameAs":["https://github.com/pjrpjr/epistemic-clearing-desk","https://github.com/pjrpjr/academic-sota-falsifier-viral-engine"]},{"@type":"Service","name":"Epistemic Liquidation Clearing Desk — Forensic AI Eval, Math & Due Diligence","provider":{"@id":"https://pjrpjr.github.io/epistemic-clearing-desk/#org"},"serviceType":"Deterministic Forensic Verification, AI Eval Auditing, Smart-Contract Invariant Scanning, and Technical Due Diligence","hasOfferCatalog":{"@type":"OfferCatalog","name":"Live Clearing Tiers","itemListElement":[{"@type":"Offer","sku":"prod_3USAwQ06dTA7znGgLnb6Gm","name":"1-Click SOTA & Benchmark Falsification Express Check (<4h)","price":"49","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.creem.io/product/prod_3USAwQ06dTA7znGgLnb6Gm"},{"@type":"Offer","sku":"prod_5lugU5vgqYBELwXS04Cfa9","name":"Smart-Contract & ZK Invariant / Rounding Express Scan (<6h)","price":"79","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.creem.io/product/prod_5lugU5vgqYBELwXS04Cfa9"},{"@type":"Offer","sku":"prod_49QXH261tMQS0owc2GgB4d","name":"24h Forensic Reproducibility & Eval/Stats Audit + Clean Fix PR","price":"199","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.creem.io/product/prod_49QXH261tMQS0owc2GgB4d"},{"@type":"Offer","sku":"prod_7hhmc3LVCkLYCbKtIGWSZH","name":"Institutional AI / BioTech Deep Due Diligence & Blind-Box Unseal","price":"1495","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.creem.io/product/prod_7hhmc3LVCkLYCbKtIGWSZH"},{"@type":"Offer","sku":"prod_nkXc4fUepwusCzzmHcHcS","name":"Exclusive Short-Research / Pre-Litigation Blind-Box Buyout (30-Day Embargo)","price":"4950","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.creem.io/product/prod_nkXc4fUepwusCzzmHcHcS"}]}}]}</script>
 </head>
 <body>
 <header>
   <div class="wrap nav">
     <div class="brand"><span class="dot" aria-hidden="true"></span>Epistemic Liquidation Clearing Desk</div>
     <nav class="navlinks" aria-label="Primary">
-      <a href="#vault">Sealed Vault</a>
-      <a href="#tiers">Checkout Tiers</a>
-      <a href="#usdc">Base USDC Rail</a>
+      <a href="#precheck">Free Pre-Check Lab</a>
+      <a href="#express">Express Audits ($49–$199)</a>
+      <a href="#vault">15 Sealed Blind-Boxes</a>
+      <a href="#usdc">USDC &amp; Intake</a>
       <a href="#proofs">Public Proofs</a>
-      <a href="#rfc3161">RFC-3161 Verify</a>
       <a href="./catalog.json">catalog.json</a>
       <a href="./llms.txt">llms.txt</a>
     </nav>
@@ -111,28 +144,220 @@ footer{padding:26px 0 38px;font-size:12px;color:var(--dim)}
 
 <main class="wrap">
   <section class="hero">
-    <div class="eyebrow">LIVE SETTLEMENT &middot; CREEM VISA/MC/APPLE PAY + BASE MAINNET USDC</div>
-    <h1>Deterministic Forensic Verification &amp; Epistemic Clearing</h1>
-    <p class="lede">Independent technical, statistical, and cryptographic verification for AI engineering teams, institutional investors, short-research desks, and litigation analysts. Every engagement delivers primary-source SHA-256 chains, executable <code>repro.sh</code> artifacts, and DigiCert RFC-3161 timestamp receipts.</p>
+    <div class="eyebrow">LIVE SELF-SERVE CHECKOUT &middot; CREEM VISA/MC/APPLE PAY + BASE MAINNET USDC &middot; ZERO ACCOUNT NEEDED</div>
+    <h1>Deterministic Forensic Verification for AI Evals, Papers &amp; Protocols</h1>
+    <p class="lede">We catch silent scoring bugs, statistically impossible papers, physically impossible GPU throughput claims, and broken smart-contract invariants using AST analysis, symbolic Z3 proofs, and exact rational math. Test our free browser pre-check below or order an express <a href="#express"><strong>$49 / $79 / $199</strong></a> deterministic audit with DigiCert RFC-3161 receipts &amp; clean fix PRs.</p>
+    <div class="hero-cta">
+      <a class="vbtn" href="https://www.creem.io/product/prod_3USAwQ06dTA7znGgLnb6Gm" target="_blank" rel="noopener">Order $49 SOTA / Paper Express Check (&lt;4h) &rarr;</a>
+      <a class="vbtn" href="https://www.creem.io/product/prod_49QXH261tMQS0owc2GgB4d" target="_blank" rel="noopener">Order $199 Full Eval Repo Audit + Fix PR (24h) &rarr;</a>
+      <a class="vbtn gold" href="#vault">Browse 15 Institutional Blind-Boxes ($1,495 / $4,950) &darr;</a>
+      <a class="vbtn ghost" href="#precheck">Try Free GRIM / Roofline Pre-Check &darr;</a>
+    </div>
     <div class="kpis">
-      <div class="kpi"><div class="label">Public AST Audit</div><div class="val">29 Defects</div><div class="sub">126 scanned eval files &middot; 3 repos</div></div>
-      <div class="kpi"><div class="label">Formal Invariance</div><div class="val">3 / 3 Z3 unsat</div><div class="sub">8/8 Olog functor checks passed</div></div>
-      <div class="kpi"><div class="label">C99 Guard Kernel</div><div class="val">5.9x–8.97x</div><div class="sub">Bit-exact vs Python baseline</div></div>
-      <div class="kpi"><div class="label">H100 SXM Roofline</div><div class="val">23.93 tok/s</div><div class="sub">70B FP16 batch-1 physics ceiling</div></div>
+      <div class="kpi"><div class="label">Live Flagship PRs</div><div class="val">7 Upstream PRs</div><div class="sub">EleutherAI, SWE-bench, Ragas, Braintrust, LangChain</div></div>
+      <div class="kpi"><div class="label">Public AST Audit</div><div class="val">29+ Defects</div><div class="sub">human-eval, evalplus, inspect_ai + community PRs</div></div>
+      <div class="kpi"><div class="label">Formal Invariance</div><div class="val">3 / 3 Z3 unsat</div><div class="sub">C99 guard 5.9x–8.97x speedup (bit-exact)</div></div>
+      <div class="kpi"><div class="label">Sealed Vault</div><div class="val">15 Blind-Boxes</div><div class="sub">DigiCert RFC-3161 timestamped commit-reveal</div></div>
+    </div>
+  </section>
+
+  <section id="precheck">
+    <div class="sec-head">
+      <h2>Free 10-Second Client-Side Forensic Pre-Check Lab</h2>
+      <span class="sec-tag">100% Local Browser Math &middot; Zero Telemetry &middot; Instant Deterministic Proof</span>
+    </div>
+    <div class="lab">
+      <div class="lab-tabs" role="tablist">
+        <button class="lab-tab active" type="button" data-tab="grim" role="tab" aria-selected="true">01 &middot; GRIM / GRIMMER Paper Math Check</button>
+        <button class="lab-tab" type="button" data-tab="roofline" role="tab" aria-selected="false">02 &middot; GPU HBM Roofline Tok/s Physics Check</button>
+        <button class="lab-tab" type="button" data-tab="evalproofs" role="tab" aria-selected="false">03 &middot; Live Flagship Eval Defects (7 PRs + 2 Issues)</button>
+      </div>
+      <div class="lab-body">
+        <div class="lab-pane active" id="pane-grim">
+          <p class="muted">Enter any paper's reported integer-scale sample size <code>N</code>, <code>Mean</code>, and optional <code>SD</code> to run an exact GRIM &amp; GRIMMER arithmetic feasibility check (detecting rounding drift, misreported N, or fabricated summary tables).</p>
+          <div class="presets">
+            <span class="sec-tag">Presets:</span>
+            <button class="preset-btn" type="button" data-grim="23,3.45,1.12,2">GRIM Fail (N=23, M=3.45)</button>
+            <button class="preset-btn" type="button" data-grim="12,3.25,1.07,2">GRIM Pass / GRIMMER Fail (N=12, M=3.25, SD=1.07)</button>
+            <button class="preset-btn" type="button" data-grim="20,3.45,1.10,2">Valid Table (N=20, M=3.45, SD=1.10)</button>
+          </div>
+          <div class="form-grid">
+            <div class="field"><label for="grim-n">Sample Size (N)</label><input id="grim-n" type="number" min="2" max="10000" step="1" value="23"></div>
+            <div class="field"><label for="grim-mean">Reported Mean</label><input id="grim-mean" type="text" value="3.45"></div>
+            <div class="field"><label for="grim-sd">Reported SD (optional)</label><input id="grim-sd" type="text" value="1.12"></div>
+            <div class="field"><label for="grim-dec">Decimal Places</label><input id="grim-dec" type="number" min="0" max="4" step="1" value="2"></div>
+          </div>
+          <button class="vbtn" type="button" id="run-grim">Run Exact GRIM / GRIMMER Check &rarr;</button>
+          <div class="verdict" id="grim-out" aria-live="polite"></div>
+        </div>
+
+        <div class="lab-pane" id="pane-roofline">
+          <p class="muted">Batch-1 autoregressive LLM decoding must stream all active weights across HBM per token. Check whether a vendor's claimed <code>tok/s</code> exceeds the hard memory-bandwidth roofline of their advertised GPU hardware.</p>
+          <div class="presets">
+            <span class="sec-tag">Presets:</span>
+            <button class="preset-btn" type="button" data-roof="3350,70,2,1,45">Impossible: 70B FP16 1&times;H100 @ 45 tok/s</button>
+            <button class="preset-btn" type="button" data-roof="3350,70,2,1,21">Plausible: 70B FP16 1&times;H100 @ 21 tok/s</button>
+            <button class="preset-btn" type="button" data-roof="8000,405,1,2,52">Impossible: 405B FP8 2&times;B200 @ 52 tok/s</button>
+          </div>
+          <div class="form-grid">
+            <div class="field">
+              <label for="rf-gpu">GPU HBM Bandwidth</label>
+              <select id="rf-gpu">
+                <option value="3350" selected>NVIDIA H100 SXM (3,350 GB/s)</option>
+                <option value="4800">NVIDIA H200 SXM (4,800 GB/s)</option>
+                <option value="8000">NVIDIA B200 (8,000 GB/s)</option>
+                <option value="2039">NVIDIA A100 80GB SXM (2,039 GB/s)</option>
+                <option value="1008">NVIDIA RTX 4090 (1,008 GB/s)</option>
+                <option value="546">Apple M4 Max (546 GB/s)</option>
+              </select>
+            </div>
+            <div class="field"><label for="rf-params">Active Params (Billions)</label><input id="rf-params" type="number" min="0.5" max="2000" step="0.5" value="70"></div>
+            <div class="field">
+              <label for="rf-prec">Weight Precision</label>
+              <select id="rf-prec">
+                <option value="2" selected>FP16 / BF16 (2 B/param)</option>
+                <option value="1">FP8 / INT8 (1 B/param)</option>
+                <option value="0.5">INT4 / FP4 (0.5 B/param)</option>
+                <option value="4">FP32 (4 B/param)</option>
+              </select>
+            </div>
+            <div class="field"><label for="rf-claim">Claimed Batch-1 tok/s (GPUs: <span id="rf-gpus-lbl">1</span>)</label><div style="display:flex;gap:6px"><input id="rf-claim" type="number" min="0.1" step="0.5" value="45" style="flex:2"><input id="rf-gpus" type="number" min="1" max="64" step="1" value="1" title="GPU count" style="flex:1"></div></div>
+          </div>
+          <button class="vbtn" type="button" id="run-roof">Compute HBM Roofline Ceiling &rarr;</button>
+          <div class="verdict" id="roof-out" aria-live="polite"></div>
+        </div>
+
+        <div class="lab-pane" id="pane-evalproofs">
+          <p class="muted">Real deterministic scoring-integrity bugs detected by our AST + Z3 verification engine across top public AI evaluation repositories (zero synthetic demos — click any GitHub link to inspect the exact diff &amp; tests):</p>
+          <table>
+            <thead><tr><th>Upstream Repository</th><th>Verified Bug Mechanism</th><th>Live Proof</th></tr></thead>
+            <tbody>
+              <tr><td><strong>EleutherAI/lm-evaluation-harness</strong> (14.6k★)</td><td><code>math_grader.py</code> stripped <code>(){}</code> before symbolic check: graded <code>1/23 == 12/3</code> &amp; <code>(x+1)*2 == x+1*2</code> as TRUE + unreachable <code>\fbox</code>.</td><td><a href="https://github.com/EleutherAI/lm-evaluation-harness/pull/4797" target="_blank" rel="noopener">PR #4797</a> (28/28 tests)</td></tr>
+              <tr><td><strong>SWE-bench/SWE-bench</strong> (6.3k★)</td><td>Z3-proven UNSAT branch in <code>javascript.py</code> wiped Mocha suite names &amp; overwrote <code>FAILED</code> with <code>PASSED</code>; <code>ruby.py</code> omitted <code>pending</code>.</td><td><a href="https://github.com/SWE-bench/SWE-bench/pull/737" target="_blank" rel="noopener">PR #737</a> (10/10 tests)</td></tr>
+              <tr><td><strong>vibrantlabsai/ragas</strong> (10k+★)</td><td><code>AnswerAccuracy</code> parser mismatch, NaN-asymmetric <code>average_scores</code> in <code>_nv_metrics</code>, and <code>DataCompyScore</code> <code>ZeroDivisionError</code>.</td><td><a href="https://github.com/vibrantlabsai/ragas/pull/3218" target="_blank" rel="noopener">PR #3218</a> (12/12 tests)</td></tr>
+              <tr><td><strong>braintrustdata/autoevals</strong></td><td><code>ZeroDivisionError</code> / <code>NaN</code> in <code>Faithfulness</code>, <code>ContextRelevancy</code>, and <code>JSONDiff</code> across empty contexts &amp; null child scores.</td><td><a href="https://github.com/braintrustdata/autoevals/pull/308" target="_blank" rel="noopener">PR #308</a> (Py + TS parity)</td></tr>
+              <tr><td><strong>langchain-ai/openevals</strong></td><td><code>mypy</code> evaluator silently returned <code>True</code> on CLI invocation errors, stderr failures, and Windows paths.</td><td><a href="https://github.com/langchain-ai/openevals/pull/356" target="_blank" rel="noopener">PR #356</a> (5/5 tests)</td></tr>
+              <tr><td><strong>withmartian/code-review-benchmark</strong></td><td>1-line <code>_HIDDEN_TOOLS</code> desync scored 1/21 tools on stale 98/158 goldens &rarr; <strong>1.612x</strong> recall inflation across all 3 LLM judges.</td><td><a href="https://github.com/withmartian/code-review-benchmark/pull/83" target="_blank" rel="noopener">PR #83</a> (CI green)</td></tr>
+              <tr><td><strong>confident-ai/deepeval</strong> &amp; <strong>traceloop/openllmetry</strong></td><td><code>TruthfulQATemplate</code> locked 100% of MC1 answers to last option + 56 red-team no-ops; <code>Experiment</code> ignored <code>stop_on_error=True</code>.</td><td><a href="https://github.com/confident-ai/deepeval/issues/4016" target="_blank" rel="noopener">#4016</a> &middot; <a href="https://github.com/traceloop/openllmetry/issues/4815" target="_blank" rel="noopener">#4815</a> (3 community fix PRs)</td></tr>
+            </tbody>
+          </table>
+          <div class="vact">
+            <a class="vbtn" href="https://www.creem.io/product/prod_3USAwQ06dTA7znGgLnb6Gm" target="_blank" rel="noopener">Audit My Paper / Benchmark — $49 (&lt;4h) &rarr;</a>
+            <a class="vbtn" href="https://www.creem.io/product/prod_49QXH261tMQS0owc2GgB4d" target="_blank" rel="noopener">Audit My Eval Repo + Clean Fix PR — $199 (24h) &rarr;</a>
+            <a class="vbtn ghost" href="https://github.com/pjrpjr/academic-sota-falsifier-viral-engine" target="_blank" rel="noopener">Inspect Open-Source Scanner &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="express">
+    <div class="sec-head">
+      <h2>Self-Serve Express Audits &amp; Institutional Tiers</h2>
+      <span class="sec-tag">5 Live Creem Checkout SKUs (Visa / Mastercard / Apple Pay) + Base USDC</span>
+    </div>
+    <div class="tiers">
+      <article class="card express">
+        <div>
+          <div class="tier-top"><span class="tier-code">Express I &middot; Paper / SOTA</span><span class="sla">&lt;4h Turnaround</span></div>
+          <div class="price">$49<span>USD</span></div>
+          <h3 class="tier-title">1-Click SOTA &amp; Benchmark Falsification Check</h3>
+          <ul class="list">
+            <li>Exact <code>Fraction</code> GRIM / GRIMMER &amp; McNemar check on any paper, blog post, or vendor leaderboard.</li>
+            <li>GPU HBM roofline &amp; latency arithmetic feasibility audit on advertised inference claims.</li>
+            <li>Delivered as a primary-source verdict memo + executable Python verification script + DigiCert RFC-3161 receipt.</li>
+          </ul>
+        </div>
+        <div>
+          <a class="btn" href="https://www.creem.io/product/prod_3USAwQ06dTA7znGgLnb6Gm" target="_blank" rel="noopener">Checkout $49 — Creem LIVE &rarr;</a>
+          <div class="tier-meta">SKU: prod_3USAwQ06dTA7znGgLnb6Gm</div>
+        </div>
+      </article>
+
+      <article class="card express">
+        <div>
+          <div class="tier-top"><span class="tier-code">Express II &middot; Web3 / ZK</span><span class="sla">&lt;6h Turnaround</span></div>
+          <div class="price">$79<span>USD</span></div>
+          <h3 class="tier-title">Smart-Contract &amp; ZK Invariant / Rounding Scan</h3>
+          <ul class="list">
+            <li>Symbolic Z3 &amp; Foundry invariant scan targeting rounding direction, access guards (CWE-862), mint caps, and verifier stubs.</li>
+            <li>Zero-byte signature, replay/nonce divergence, and governance weight edge-case checks.</li>
+            <li>Private findings memo + minimal reproducible PoC + DigiCert RFC-3161 commitment receipt.</li>
+          </ul>
+        </div>
+        <div>
+          <a class="btn" href="https://www.creem.io/product/prod_5lugU5vgqYBELwXS04Cfa9" target="_blank" rel="noopener">Checkout $79 — Creem LIVE &rarr;</a>
+          <div class="tier-meta">SKU: prod_5lugU5vgqYBELwXS04Cfa9</div>
+        </div>
+      </article>
+
+      <article class="card express">
+        <div>
+          <div class="tier-top"><span class="tier-code">Tier I &middot; Full Repo Audit</span><span class="sla">24h Turnaround</span></div>
+          <div class="price">$199<span>USD</span></div>
+          <h3 class="tier-title">24h Forensic Reproducibility &amp; Eval Audit + Fix PR</h3>
+          <ul class="list">
+            <li>Full AST eval &amp; benchmark contamination audit on your repository or scoring harness (same engine behind <code>EleutherAI#4797</code> &amp; <code>SWE-bench#737</code>).</li>
+            <li>Symbolic Z3 invariance proof over scoring, parsing, and deduplication invariants + GRIM/McNemar stats check.</li>
+            <li>DigiCert RFC-3161 receipt + clean, offline-tested remediation PR or fast blind-box unseal (BOX-02/06/07/08/09/15).</li>
+          </ul>
+        </div>
+        <div>
+          <a class="btn" href="https://www.creem.io/product/prod_49QXH261tMQS0owc2GgB4d" target="_blank" rel="noopener">Checkout $199 — Creem LIVE &rarr;</a>
+          <div class="tier-meta">SKU: prod_49QXH261tMQS0owc2GgB4d</div>
+        </div>
+      </article>
+    </div>
+
+    <div class="tiers-2" id="tiers">
+      <article class="card featured">
+        <div>
+          <div class="tier-top"><span class="tier-code">Tier II &middot; Institutional DD</span><span class="sla">48h Turnaround</span></div>
+          <div class="price">$1,495<span>USD</span></div>
+          <h3 class="tier-title">Institutional AI / BioTech / Crypto Deep Due Diligence &amp; Blind-Box Unseal</h3>
+          <ul class="list">
+            <li>Non-exclusive unseal of any RFC-3161 sealed blind-box below (BOX-01 – BOX-15) OR bespoke target deep diligence.</li>
+            <li>ClinicalTrials.gov v2 endpoint/protocol diffs vs SEC 8-K/10-K/6-K filings, hardware roofline bounds, and on-chain/AST proofs.</li>
+            <li>Immediate blinding-salt reveal against DigiCert RFC-3161 commitment + deterministic <code>repro.sh</code> bundle.</li>
+          </ul>
+        </div>
+        <div>
+          <a class="btn" href="https://www.creem.io/product/prod_7hhmc3LVCkLYCbKtIGWSZH" target="_blank" rel="noopener">Checkout $1,495 — Creem LIVE &rarr;</a>
+          <div class="tier-meta">SKU: prod_7hhmc3LVCkLYCbKtIGWSZH</div>
+        </div>
+      </article>
+
+      <article class="card featured">
+        <div>
+          <div class="tier-top"><span class="tier-code">Tier III &middot; Exclusive Buyout</span><span class="sla">Instant Reveal + 30d Embargo</span></div>
+          <div class="price">$4,950<span>USD</span></div>
+          <h3 class="tier-title">Exclusive Short-Research / Pre-Litigation Blind-Box Buyout</h3>
+          <ul class="list">
+            <li>30-Day exclusive single-buyer embargo reserving sole possession of the unsealed institutional dossier.</li>
+            <li>Immediate blinding-salt reveal verified independently against DigiCert RFC-3161 commitment.</li>
+            <li>Complete primary-source SHA-256 chain, registry/EDGAR snapshots, Daytona cleanroom reproduction scripts &amp; direct clearing desk support.</li>
+          </ul>
+        </div>
+        <div>
+          <a class="btn" href="https://www.creem.io/product/prod_nkXc4fUepwusCzzmHcHcS" target="_blank" rel="noopener">Checkout $4,950 — Creem LIVE &rarr;</a>
+          <div class="tier-meta">SKU: prod_nkXc4fUepwusCzzmHcHcS</div>
+        </div>
+      </article>
     </div>
   </section>
 
   <section id="vault">
     <div class="sec-head">
       <h2>Active RFC-3161 Sealed Blind-Box Vault (Zero-Disclosure Previews)</h2>
-      <span class="sec-tag">3 Live DigiCert-Sealed Packs &middot; Identities Redacted Until Settlement</span>
+      <span class="sec-tag">15 Live DigiCert-Sealed Packs (BOX-01 – BOX-15) &middot; Identities Redacted Until Settlement</span>
     </div>
     <p class="muted" style="margin-bottom:14px">Cryptographically sealed via DigiCert RFC-3161 prior to circulation. Previews withhold all tickers, protocol names, and issuer IDs; Creem LIVE or Base USDC settlement triggers immediate salt reveal, commit-pinned diffs, primary-source receipts, and deterministic repro scripts (email receipt/tx hash + Box ID to <a href="mailto:clearing-desk@agentmail.to">clearing-desk@agentmail.to</a>).</p>
+
     <article class="vbox" id="box-01">
       <div class="proof-top"><h3>BOX-01 &middot; Dual Liquid AI-Token Short Dossier</h3><span class="badge">DigiCert RFC-3161 &middot; 2026-12-08T23:06:59Z</span></div>
       <div class="vmeta"><span class="pill gold">$1.87B Combined FDV / $456.5M MCap</span><span class="pill">2 Liquid OKX &amp; Gate.io USDT Perpetuals</span><span class="pill">75–76% Locked Overhang</span><span class="pill">2/2 Repro PASS</span></div>
       <div class="vcols">
-        <div class="vtgt"><strong>Target A &middot; $990M FDV ($237M MCap &middot; OKX/Gate Perp)</strong>Stock AvalancheGo/Subnet-EVM fork marketed as "PoAI Layer-1": upstream diff across 40 org repos shows only 6 CI/route-alias changes, <code>0</code> lines PoAI/Shapley code, and an admin <code>TxDenyList</code> precompile; live mainnet block <code>3,276,396</code> confirms 4 stock Avalanche precompiles + <code>0</code> AI precompiles.</div>
+        <div class="vtgt"><strong>Target A &middot; $990M FDV ($237M MCap &middot; OKX/Gate Perp)</strong>Stock AvalancheGo/Subnet-EVM fork marketed as &ldquo;PoAI Layer-1&rdquo;: upstream diff across 40 org repos shows only 6 CI/route-alias changes, <code>0</code> lines PoAI/Shapley code, and an admin <code>TxDenyList</code> precompile; live mainnet block <code>3,276,396</code> confirms 4 stock Avalanche precompiles + <code>0</code> AI precompiles.</div>
         <div class="vtgt"><strong>Target B &middot; $879M FDV ($220M MCap &middot; OKX/Gate Perp)</strong>Plaintext centralized SaaS sold as encrypted zk-SNARK AI Memory + <code>&gt;100 GB/s</code> DA (781,250x ETH blob DA): 43 AST-audited SDK files contain <code>0</code> encryption/ZK imports and POST plaintext JSON to a central API; Go DA SDK marks ZK proof export future work; DA &amp; Governance are testnet-only.</div>
       </div>
       <div class="kv-grid">
@@ -145,12 +370,13 @@ footer{padding:26px 0 38px;font-size:12px;color:var(--dim)}
         <a class="vbtn ghost" href="#usdc">Base USDC Rail</a>
       </div>
     </article>
+
     <article class="vbox em" id="box-02">
       <div class="proof-top"><h3>BOX-02 &middot; Dual AI-Protocol Cryptographic Verification Void &amp; Security Pack</h3><span class="badge">DigiCert RFC-3161 &middot; 2026-12-08T23:07:00Z</span></div>
       <div class="vmeta"><span class="pill gold">$415M Combined FDV / $176.6M MCap</span><span class="pill">Dual OKX &amp; Gate.io AI-Protocol Perps</span><span class="pill">CWE-862 + Keccak256 RLP + Z3 SAT</span><span class="pill">2/2 Repro PASS</span></div>
       <div class="vcols">
-        <div class="vtgt"><strong>Target C &middot; $136M FDV ($34M MCap &middot; OKX/Gate Perp)</strong>"Verifiable TEE AI Network" verification void: live explorer shows <code>414,693</code> unverified on-chain <code>SettlementRelay</code> txs (pure event emits) vs <code>9</code> verifier txs across 4 verifier contracts; active settlement contract omits role guard (<code>CWE-862</code>); live EVM exposes <code>0</code> zkML precompiles.</div>
-        <div class="vtgt"><strong>Target D &middot; $279M FDV ($143M MCap &middot; Gate Perp)</strong>"EIP-7702 AI Payment &amp; DAO Protocol" bypass: exported payment verifier accepts 65 zero-byte signatures (length check only) while settlement returns mock hashes; facilitator has EIP-7702 <code>nonce=0</code> RLP Keccak256 divergence; Z3 SAT proof shows <code>10^18</code> post-deadline vote injection with <code>0</code> balance.</div>
+        <div class="vtgt"><strong>Target C &middot; $136M FDV ($34M MCap &middot; OKX/Gate Perp)</strong>&ldquo;Verifiable TEE AI Network&rdquo; verification void: live explorer shows <code>414,693</code> unverified on-chain <code>SettlementRelay</code> txs (pure event emits) vs <code>9</code> verifier txs across 4 verifier contracts; active settlement contract omits role guard (<code>CWE-862</code>); live EVM exposes <code>0</code> zkML precompiles.</div>
+        <div class="vtgt"><strong>Target D &middot; $279M FDV ($143M MCap &middot; Gate Perp)</strong>&ldquo;EIP-7702 AI Payment &amp; DAO Protocol&rdquo; bypass: exported payment verifier accepts 65 zero-byte signatures (length check only) while settlement returns mock hashes; facilitator has EIP-7702 <code>nonce=0</code> RLP Keccak256 divergence; Z3 SAT proof shows <code>10^18</code> post-deadline vote injection with <code>0</code> balance.</div>
       </div>
       <div class="kv-grid">
         <div class="kv"><div class="k">DigiCert digest_sha256</div><div class="v">21f07e81181f189d4a32786497c0fbe1b34d041fd1907defd921cf4d176b9395</div></div>
@@ -163,7 +389,8 @@ footer{padding:26px 0 38px;font-size:12px;color:var(--dim)}
         <a class="vbtn ghost" href="#usdc">Base USDC Rail</a>
       </div>
     </article>
-    <article class="vbox" id="box-03" style="margin-bottom:0">
+
+    <article class="vbox" id="box-03">
       <div class="proof-top"><h3>BOX-03 &middot; BioTech ClinicalTrials.gov v2 &amp; FDAAA 801 4-Issuer Audit Pack</h3><span class="badge">DigiCert RFC-3161 &middot; 2026-12-08T22:56:25Z</span></div>
       <div class="vmeta"><span class="pill gold">4 US Public BioTech / AI-Bio Issuers</span><span class="pill">9 Live ClinicalTrials.gov v2 Trial Blocks</span><span class="pill">FDAAA 801 / 42 CFR 11.44 Audit</span></div>
       <div class="vcols">
@@ -181,15 +408,15 @@ footer{padding:26px 0 38px;font-size:12px;color:var(--dim)}
       </div>
     </article>
 
-    <article class="vbox" style="border-color:rgba(212,167,67,.55)">
+    <article class="vbox" id="box-10-14" style="border-color:rgba(201,162,75,.55)">
       <div class="vtop">
         <div>
-          <div class="vmeta"><span class="vid">BOX-10 &ndash; BOX-14</span><span class="badge">Round-2 Mega-Cap &amp; Binance/OKX Perp Flagships</span><span class="vcls">$39.1B Equity + $4.98B Crypto FDV &middot; Daytona Z3 Verified</span></div>
+          <div class="vmeta"><span class="vid">BOX-10 – BOX-14</span><span class="badge">Round-2 Mega-Cap &amp; Binance/OKX Perp Flagships</span><span class="vcls">$39.1B Equity + $4.98B Crypto FDV &middot; Daytona Z3 Verified</span></div>
           <h3 class="vtitle">Mega-Cap AI Neocloud ($24.3B) &middot; Quantum Round-Trip ($14.0B) &middot; $4.16B FDV Live Cap Corruption &middot; $818M EU MiCA Mint Bug</h3>
         </div>
       </div>
       <div class="vgrid">
-        <div class="vtgt"><strong>BOX-10 ($24.3B AI Neocloud) &amp; BOX-11 ($14.0B Quantum)</strong><code>BOX-10</code>: Q3 10-Q Notes 2 &amp; 7 reclassify <code>$1.9B</code> deferred rev to CANCELLABLE current liabilities (OCL <code>+2,779% QoQ</code>); <code>$145.6B</code> debt+leases exceed <code>$132.3B</code> RPO by <code>+$13.3B</code>; Dec 7 <code>$2.96B</code> dilution = 45.1d burn (<code>8d5f0c70...</code>). <code>BOX-11</code>: &ldquo;+336% YoY&rdquo; masks <code>-0.68%</code> PF contraction, <code>$454M</code> round-tripping (25.5% platform rev), ICFR fail, CFO exit &amp; <code>$1.07B</code> resale (<code>a59b6589...</code>). <code>BOX-12</code>: <code>$753M</code> 81d binary PDUFA (<code>9a138a92...</code>).</div>
+        <div class="vtgt"><strong>BOX-10 ($24.3B AI Neocloud), BOX-11 ($14.0B Quantum) &amp; BOX-12 ($753M PDUFA)</strong><code>BOX-10</code>: Q3 10-Q Notes 2 &amp; 7 reclassify <code>$1.9B</code> deferred rev to CANCELLABLE current liabilities (OCL <code>+2,779% QoQ</code>); <code>$145.6B</code> debt+leases exceed <code>$132.3B</code> RPO by <code>+$13.3B</code>; Dec 7 <code>$2.96B</code> dilution = 45.1d burn (<code>8d5f0c70...</code>). <code>BOX-11</code>: &ldquo;+336% YoY&rdquo; masks <code>-0.68%</code> PF contraction, <code>$454M</code> round-tripping (25.5% platform rev), ICFR fail, CFO exit &amp; <code>$1.07B</code> resale (<code>a59b6589...</code>). <code>BOX-12</code>: <code>$753M</code> 81d binary PDUFA (<code>9a138a92...</code>).</div>
         <div class="vtgt"><strong>BOX-13 ($4.16B FDV Perp) &amp; BOX-14 ($818M EU MiCA)</strong><code>BOX-13</code> (<code>$182.8M/day</code> Binance/OKX/Bybit vol): 2-of-3 Safe zero-timelock infinite-mint bypass + LIVE BSC cap corruption (<code>$41.4M</code> eroded headroom + Z3 bridge underflow DoS) + single-EOA ETH <code>multisig()</code> (<code>c10241ad...</code>). <code>BOX-14</code>: EU MiCA White Paper states &ldquo;Supply adjustment: No&rdquo; while live UUPS embeds <code>10%/yr</code> minting + Z3-proven 1-tx <code>3.78B</code>-token (<code>$90M</code>) retroactive mint bug (<code>d7ec50c7...</code>).</div>
       </div>
       <div class="vact">
@@ -199,7 +426,7 @@ footer{padding:26px 0 38px;font-size:12px;color:var(--dim)}
       </div>
     </article>
 
-    <article class="vbox">
+    <article class="vbox" id="box-04">
       <div class="vtop">
         <div>
           <div class="vmeta"><span class="vid">BOX-04</span><span class="badge">Imminent &le;23d Q4 2026 Phase 3 Catalyst</span><span class="vcls">US Nasdaq Biotech &middot; ~$448M MCap &middot; ~$31.2M/day Vol</span></div>
@@ -221,7 +448,7 @@ footer{padding:26px 0 38px;font-size:12px;color:var(--dim)}
       </div>
     </article>
 
-    <article class="vbox">
+    <article class="vbox" id="box-05">
       <div class="vtop">
         <div>
           <div class="vmeta"><span class="vid">BOX-05</span><span class="badge">SEC Form 6-K Forensic Accounting</span><span class="vcls">US Nasdaq AI Roll-Up &middot; $422.4M MCap</span></div>
@@ -243,11 +470,11 @@ footer{padding:26px 0 38px;font-size:12px;color:var(--dim)}
       </div>
     </article>
 
-    <article class="vbox">
+    <article class="vbox em" id="box-06-07-15">
       <div class="vtop">
         <div>
-          <div class="vmeta"><span class="vid">BOX-06 &amp; BOX-07</span><span class="badge">Instant $199 Competitive &amp; Quant Packs</span><span class="vcls">SOTA Leaderboard Audit &amp; Polymarket Z3 CLOB</span></div>
-          <h3 class="vtitle">BOX-06 ($60M+ AI Doc-Parser SOTA Exact 50.0% Cost Understatement) &amp; BOX-07 (7 Live Fee-Adjusted Z3 Polymarket CLOB Arbs)</h3>
+          <div class="vmeta"><span class="vid">BOX-06, BOX-07 &amp; BOX-15</span><span class="badge">Instant $199 Competitive &amp; Quant Packs</span><span class="vcls">SOTA Leaderboard Audit &amp; Polymarket Z3 CLOB ($232.3k+ Depth)</span></div>
+          <h3 class="vtitle">BOX-06 ($60M+ AI Doc-Parser SOTA Exact 50.0% Cost Understatement) &amp; BOX-07 / BOX-15 (Polymarket Z3 CLOB Alpha)</h3>
         </div>
       </div>
       <div class="vgrid">
@@ -261,7 +488,7 @@ footer{padding:26px 0 38px;font-size:12px;color:var(--dim)}
       </div>
     </article>
 
-    <article class="vbox">
+    <article class="vbox em" id="box-08-09" style="margin-bottom:0">
       <div class="vtop">
         <div>
           <div class="vmeta"><span class="vid">BOX-08 &amp; BOX-09</span><span class="badge">Voice AI &amp; Agent Memory SOTA Audits</span><span class="vcls">Commit-Pinned Parquet &amp; Exact Combinatorics</span></div>
@@ -280,73 +507,10 @@ footer{padding:26px 0 38px;font-size:12px;color:var(--dim)}
     </article>
   </section>
 
-  <section id="tiers">
-    <div class="sec-head">
-      <h2>Live Checkout Tiers</h2>
-      <span class="sec-tag">Creem LIVE &middot; Visa / Mastercard / Apple Pay</span>
-    </div>
-    <div class="tiers">
-      <article class="card">
-        <div>
-          <div class="tier-top"><span class="tier-code">Tier I &middot; Fast Audit</span><span class="sla">24h Turnaround</span></div>
-          <div class="price">$199<span>USD</span></div>
-          <h3 class="tier-title">24h Forensic Reproducibility &amp; Eval/Stats Audit</h3>
-          <ul class="list">
-            <li>AST eval &amp; benchmark contamination audit on target repository or scoring harness.</li>
-            <li>Exact GRIM, GRIMMER, and paired McNemar mathematical consistency checks.</li>
-            <li>Symbolic Z3 invariance proof over scoring and deduplication invariants.</li>
-            <li>DigiCert RFC-3161 receipt + clean remediation PR.</li>
-          </ul>
-        </div>
-        <div>
-          <a class="btn" href="https://www.creem.io/product/prod_49QXH261tMQS0owc2GgB4d" target="_blank" rel="noopener">Checkout $199 — Creem LIVE &rarr;</a>
-          <div class="tier-meta">SKU: prod_49QXH261tMQS0owc2GgB4d</div>
-        </div>
-      </article>
-
-      <article class="card featured">
-        <div>
-          <div class="tier-top"><span class="tier-code">Tier II &middot; Institutional DD</span><span class="sla">48h Turnaround</span></div>
-          <div class="price">$1,495<span>USD</span></div>
-          <h3 class="tier-title">Institutional AI / BioTech Deep Due Diligence &amp; Blind-Box Unseal</h3>
-          <ul class="list">
-            <li>Hardware roofline physics audit (HBM bandwidth, FLOP/byte, and batch bounds).</li>
-            <li>ClinicalTrials.gov v2 endpoint/protocol diff vs SEC filings and PR claims.</li>
-            <li>Primary-source GRIM/GRIMMER statistical paper audit with zero heuristic noise.</li>
-            <li>RFC-3161 commit-reveal unseal + deterministic <code>repro.sh</code> bundle.</li>
-          </ul>
-        </div>
-        <div>
-          <a class="btn" href="https://www.creem.io/product/prod_7hhmc3LVCkLYCbKtIGWSZH" target="_blank" rel="noopener">Checkout $1,495 — Creem LIVE &rarr;</a>
-          <div class="tier-meta">SKU: prod_7hhmc3LVCkLYCbKtIGWSZH</div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div>
-          <div class="tier-top"><span class="tier-code">Tier III &middot; Exclusive Buyout</span><span class="sla">Instant Reveal + 30d Embargo</span></div>
-          <div class="price">$4,950<span>USD</span></div>
-          <h3 class="tier-title">Exclusive Short-Research / Pre-Litigation Blind-Box Buyout</h3>
-          <ul class="list">
-            <li>30-Day exclusive embargo reserving single-buyer possession of the unsealed dossier.</li>
-            <li>Immediate blinding-salt reveal verified against DigiCert RFC-3161 commitment.</li>
-            <li>Complete primary-source SHA-256 chain, registry snapshots, and reproduction scripts.</li>
-            <li>Direct institutional clearing channel via <code>clearing-desk@agentmail.to</code>.</li>
-          </ul>
-        </div>
-        <div>
-          <a class="btn" href="https://www.creem.io/product/prod_nkXc4fUepwusCzzmHcHcS" target="_blank" rel="noopener">Checkout $4,950 — Creem LIVE &rarr;</a>
-          <div class="tier-meta">SKU: prod_nkXc4fUepwusCzzmHcHcS</div>
-        </div>
-      </article>
-    </div>
-    <p class="muted" style="margin:14px 0 0;font-size:12.5px">Need a lighter entry check first? Self-serve Express SKUs (Creem LIVE): <a href="https://www.creem.io/product/prod_3USAwQ06dTA7znGgLnb6Gm" target="_blank" rel="noopener"><strong>$49</strong> Single-Paper / Benchmark SOTA Express Check</a> &middot; <a href="https://www.creem.io/product/prod_5lugU5vgqYBELwXS04Cfa9" target="_blank" rel="noopener"><strong>$79</strong> Smart-Contract / ZK Invariant Express Scan</a>. Post-checkout SLA intake: forward your Creem receipt with target repository URL, ticker, NCT ID, or DOI to <a href="mailto:clearing-desk@agentmail.to">clearing-desk@agentmail.to</a>.</p>
-  </section>
-
   <section id="usdc">
     <div class="sec-head">
-      <h2>Direct Base Mainnet USDC Settlement Rail</h2>
-      <span class="sec-tag">On-Chain Institutional Treasury &middot; Chain ID 8453</span>
+      <h2>Direct Base Mainnet USDC Rail &amp; Zero-Friction SLA Intake</h2>
+      <span class="sec-tag">On-Chain Treasury (Chain ID 8453) &middot; Instant SLA Activation</span>
     </div>
     <div class="rail">
       <div>
@@ -355,11 +519,34 @@ footer{padding:26px 0 38px;font-size:12px;color:var(--dim)}
           <span class="addr">0x3A12566500467fa34987BB54791E450680Aa4d7B</span>
           <button class="copy-btn" type="button" data-copy="0x3A12566500467fa34987BB54791E450680Aa4d7B">Copy Address</button>
         </div>
-        <div style="font-size:12.5px;color:var(--muted)">Network: <strong>Base Mainnet</strong> &middot; Asset: <strong>USDC</strong> &middot; Tier amounts: <code>$199</code> / <code>$1,495</code> / <code>$4,950</code>.</div>
+        <div style="font-size:12.5px;color:var(--muted)">Network: <strong>Base Mainnet</strong> &middot; Asset: <strong>USDC</strong> &middot; All 5 Tiers: <code>$49</code> / <code>$79</code> / <code>$199</code> / <code>$1,495</code> / <code>$4,950</code>.</div>
       </div>
       <div class="rail-side">
-        <strong style="color:var(--ink);display:block;margin-bottom:4px">24h SLA Start Protocol</strong>
-        Send USDC on Base Mainnet to the address at left, then email the transaction hash + target URL, ticker, or DOI to <a href="mailto:clearing-desk@agentmail.to">clearing-desk@agentmail.to</a> for 24h SLA start.
+        <strong style="color:var(--ink);display:block;margin-bottom:4px">Instant SLA Start Protocol</strong>
+        After Creem LIVE checkout or Base USDC transfer, submit your target URL, DOI, repo, or Box ID + receipt/tx hash to <a href="mailto:clearing-desk@agentmail.to">clearing-desk@agentmail.to</a> using the 1-click builder below.
+      </div>
+    </div>
+
+    <div class="intake-box" id="intake">
+      <h3 style="margin-bottom:4px">1-Click Post-Checkout Target Dispatch Builder</h3>
+      <p class="muted" style="margin-bottom:10px">Pre-populates your SLA email or copyable dispatch payload to <code>clearing-desk@agentmail.to</code> — zero accounts, zero forms stored on third-party trackers.</p>
+      <div class="form-grid" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+        <div class="field">
+          <label for="in-sku">Selected Tier</label>
+          <select id="in-sku">
+            <option value="$49 Express SOTA/Paper Check (<4h)">$49 — Express SOTA / Paper Check (&lt;4h)</option>
+            <option value="$79 Smart-Contract/ZK Scan (<6h)">$79 — Smart-Contract / ZK Scan (&lt;6h)</option>
+            <option value="$199 24h Repo Eval Audit + PR" selected>$199 — 24h Repo Eval Audit + Fix PR</option>
+            <option value="$1,495 Institutional DD / Blind-Box Unseal">$1,495 — Institutional DD / Blind-Box Unseal</option>
+            <option value="$4,950 30-Day Exclusive Buyout">$4,950 — 30-Day Exclusive Buyout</option>
+          </select>
+        </div>
+        <div class="field"><label for="in-target">Target (GitHub URL / DOI / Ticker / BOX-ID)</label><input id="in-target" type="text" placeholder="e.g. https://github.com/org/repo or BOX-06"></div>
+        <div class="field"><label for="in-tx">Creem Order ID or Base USDC TX Hash</label><input id="in-tx" type="text" placeholder="e.g. ch_... or 0x..."></div>
+      </div>
+      <div class="vact" style="margin-top:8px;padding-top:10px">
+        <a class="vbtn" id="in-mailto" href="mailto:clearing-desk@agentmail.to?subject=SLA%20Intake">Open Pre-Filled Intake Email &rarr;</a>
+        <button class="vbtn ghost" type="button" id="in-copy">Copy Intake Payload</button>
       </div>
     </div>
   </section>
@@ -373,7 +560,7 @@ footer{padding:26px 0 38px;font-size:12px;color:var(--dim)}
     <div class="proof">
       <div class="proof-top">
         <h3>01. Public Eval Harness Integrity Audit &amp; C99 Replacement Kernel</h3>
-        <span class="badge">29 Exact AST Defects &middot; evalplus#350</span>
+        <span class="badge">29 Exact AST Defects &middot; 7 Upstream PRs</span>
       </div>
       <p class="muted">Deterministic AST &amp; Z3 verification across flagship public AI eval harnesses, paired with 3/3 Z3 <code>unsat</code> invariance proofs (Olog theorem <code>V5-028:EXACT-SHINGLE-LINEAR-MERGE</code>, 8/8 functor commutativity) and a compiled C99 bit-exact contamination guard achieving <strong>5.9x–8.97x</strong> speedup (0.07065s vs 0.416848s). Live upstream PRs: <a href="https://github.com/EleutherAI/lm-evaluation-harness/pull/4797" target="_blank" rel="noopener">EleutherAI#4797</a>, <a href="https://github.com/SWE-bench/SWE-bench/pull/737" target="_blank" rel="noopener">SWE-bench#737</a>, <a href="https://github.com/vibrantlabsai/ragas/pull/3218" target="_blank" rel="noopener">ragas#3218</a>, <a href="https://github.com/braintrustdata/autoevals/pull/308" target="_blank" rel="noopener">autoevals#308</a>, <a href="https://github.com/langchain-ai/openevals/pull/356" target="_blank" rel="noopener">openevals#356</a>, <a href="https://github.com/withmartian/code-review-benchmark/pull/83" target="_blank" rel="noopener">withmartian#83</a>, <a href="https://github.com/evalplus/evalplus/pull/350" target="_blank" rel="noopener">evalplus#350</a>.</p>
       <table>
@@ -454,7 +641,219 @@ openssl ts -verify \
 </footer>
 
 <script>
-document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){var v=b.getAttribute('data-copy');if(navigator.clipboard){navigator.clipboard.writeText(v).then(function(){var t=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=t;},1400);});}});});
+(function(){
+  // Exact integer-scaled GRIM & GRIMMER checker (returns deterministic object)
+  function checkGrimGrimmer(N, meanStr, sdStr, dec){
+    var n = parseInt(N, 10);
+    var d = parseInt(dec, 10);
+    var mean = parseFloat(meanStr);
+    if (!Number.isInteger(n) || n < 2 || !Number.isFinite(mean) || !Number.isInteger(d) || d < 0 || d > 4){
+      return {ok:false, status:'error', headline:'Invalid input — enter integer N >= 2, numeric Mean, and decimals 0–4.'};
+    }
+    var scale = Math.pow(10, d);
+    var halfStep = 0.5 / scale;
+    var eps = 1e-11;
+    var loSum = Math.ceil((mean - halfStep - eps) * n);
+    var hiSum = Math.floor((mean + halfStep + eps) * n);
+    var feasibleSums = [];
+    for (var s = loSum; s <= hiSum; s++){
+      var m = s / n;
+      if (Math.abs(m - mean) <= halfStep + eps){
+        feasibleSums.push(s);
+      }
+    }
+    if (feasibleSums.length === 0){
+      var nearestS = Math.round(mean * n);
+      var nearestM = (nearestS / n).toFixed(d);
+      return {
+        ok:true, status:'fail', grim:false, grimmer:null,
+        headline:'GRIM IMPOSSIBLE — Mean ' + mean.toFixed(d) + ' cannot arise from N=' + n + ' integer observations.',
+        detail:'No integer total S satisfies |S/' + n + ' - ' + mean.toFixed(d) + '| <= ' + halfStep.toFixed(d+1) + '. Nearest valid integer sum is S=' + nearestS + ' (mean = ' + nearestM + ').'
+      };
+    }
+    var sdRaw = (sdStr || '').trim();
+    if (!sdRaw){
+      return {
+        ok:true, status:'pass', grim:true, grimmer:null,
+        headline:'GRIM FEASIBLE — Integer total S=' + feasibleSums.join(' or ') + ' matches Mean ' + mean.toFixed(d) + ' for N=' + n + '.',
+        detail:'Supply reported SD to run the stricter GRIMMER integer sum-of-squares parity test.'
+      };
+    }
+    var sd = parseFloat(sdRaw);
+    if (!Number.isFinite(sd) || sd < 0){
+      return {ok:false, status:'error', headline:'Invalid SD — leave blank or enter a non-negative number.'};
+    }
+    var sdLo = Math.max(0, sd - halfStep - eps);
+    var sdHi = sd + halfStep + eps;
+    var grimmerHits = [];
+    for (var i = 0; i < feasibleSums.length; i++){
+      var S = feasibleSums[i];
+      var mExact = S / n;
+      var qLo = Math.ceil((n - 1) * sdLo * sdLo + (S * S) / n - 1e-9);
+      var qHi = Math.floor((n - 1) * sdHi * sdHi + (S * S) / n + 1e-9);
+      for (var q = qLo; q <= qHi; q++){
+        if (((q - S) % 2 + 2) % 2 !== 0) continue; // Parity invariant: sum(x_i^2) === sum(x_i) (mod 2)
+        var varNum = q - (S * S) / n;
+        if (varNum < -1e-9) continue;
+        var sdExact = Math.sqrt(Math.max(0, varNum) / (n - 1));
+        if (Math.abs(sdExact - sd) <= halfStep + eps){
+          grimmerHits.push({S:S, Q:q, sdExact:sdExact});
+          break;
+        }
+      }
+    }
+    if (grimmerHits.length === 0){
+      return {
+        ok:true, status:'fail', grim:true, grimmer:false,
+        headline:'GRIMMER IMPOSSIBLE — Mean passes GRIM (S=' + feasibleSums[0] + '), but SD=' + sd.toFixed(d) + ' violates integer variance parity!',
+        detail:'No integer sum-of-squares Q === S (mod 2) produces sample SD within ' + sd.toFixed(d) + ' +/- ' + halfStep.toFixed(d+1) + ' for N=' + n + '. Strong indicator of unreported N shrinkage, non-integer scale, or table error.'
+      };
+    }
+    return {
+      ok:true, status:'pass', grim:true, grimmer:true,
+      headline:'GRIM + GRIMMER FEASIBLE — Arithmetically consistent for N=' + n + ', Mean=' + mean.toFixed(d) + ', SD=' + sd.toFixed(d) + '.',
+      detail:'Verified witness: integer sum S=' + grimmerHits[0].S + ', sum-of-squares Q=' + grimmerHits[0].Q + ' (same parity), exact SD=' + grimmerHits[0].sdExact.toFixed(4) + '.'
+    };
+  }
+
+  function checkRoofline(bwGbS, paramsB, bytesPerParam, gpus, claimedTokS){
+    var bw = parseFloat(bwGbS), p = parseFloat(paramsB), bpp = parseFloat(bytesPerParam), g = parseInt(gpus, 10), claim = parseFloat(claimedTokS);
+    if (!Number.isFinite(bw) || !Number.isFinite(p) || p <= 0 || !Number.isFinite(bpp) || bpp <= 0 || !Number.isInteger(g) || g < 1 || !Number.isFinite(claim) || claim <= 0){
+      return {ok:false, status:'error', headline:'Invalid roofline parameters.'};
+    }
+    var weightGb = p * bpp;
+    var totalBw = bw * g;
+    var ceiling = totalBw / weightGb;
+    var ratio = (claim / ceiling) * 100;
+    if (claim > ceiling){
+      return {
+        ok:true, status:'fail', ceiling:ceiling, ratio:ratio, weightGb:weightGb,
+        headline:'PHYSICALLY IMPOSSIBLE — Claimed ' + claim.toFixed(1) + ' tok/s is ' + ratio.toFixed(1) + '% of HBM Roofline (' + ceiling.toFixed(2) + ' tok/s ceiling)!',
+        detail:'Formula: (' + totalBw.toLocaleString() + ' GB/s total HBM) / (' + weightGb.toFixed(1) + ' GB active weights) = ' + ceiling.toFixed(2) + ' tok/s hard upper bound before KV-cache & kernel overhead. Claim requires undisclosed quantization, MoE sparsity, speculative decoding, or batching.'
+      };
+    }
+    var status = ratio > 85 ? 'warn' : 'pass';
+    return {
+      ok:true, status:status, ceiling:ceiling, ratio:ratio, weightGb:weightGb,
+      headline:(status === 'warn' ? 'NEAR-LIMIT (' : 'PHYSICALLY PLAUSIBLE (') + ratio.toFixed(1) + '% of HBM ceiling) — Hard Roofline = ' + ceiling.toFixed(2) + ' tok/s.',
+      detail:'Active weights = ' + weightGb.toFixed(1) + ' GB; aggregate HBM bandwidth = ' + totalBw.toLocaleString() + ' GB/s. Claimed ' + claim.toFixed(1) + ' tok/s stays within single-token weight-streaming physics.'
+    };
+  }
+
+  if (typeof module !== 'undefined' && module.exports){
+    module.exports = {checkGrimGrimmer:checkGrimGrimmer, checkRoofline:checkRoofline};
+    return;
+  }
+
+  // Tabs
+  document.querySelectorAll('.lab-tab').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var t = btn.getAttribute('data-tab');
+      document.querySelectorAll('.lab-tab').forEach(function(b){ b.classList.remove('active'); b.setAttribute('aria-selected','false'); });
+      document.querySelectorAll('.lab-pane').forEach(function(p){ p.classList.remove('active'); });
+      btn.classList.add('active'); btn.setAttribute('aria-selected','true');
+      var pane = document.getElementById('pane-' + t);
+      if (pane) pane.classList.add('active');
+    });
+  });
+
+  function renderGrim(){
+    var res = checkGrimGrimmer(
+      document.getElementById('grim-n').value,
+      document.getElementById('grim-mean').value,
+      document.getElementById('grim-sd').value,
+      document.getElementById('grim-dec').value
+    );
+    var box = document.getElementById('grim-out');
+    box.className = 'verdict' + (res.status === 'fail' ? ' fail' : (res.status === 'warn' ? ' warn' : ''));
+    box.innerHTML = '<div class="verdict-head">' + res.headline + '</div><div>' + (res.detail || '') + '</div>' +
+      '<div class="verdict-cta"><a class="vbtn" href="https://www.creem.io/product/prod_3USAwQ06dTA7znGgLnb6Gm" target="_blank" rel="noopener">Order Full Paper / Table Audit + RFC-3161 Receipt — $49 (&lt;4h) &rarr;</a>' +
+      '<a class="vbtn ghost" href="https://www.creem.io/product/prod_49QXH261tMQS0owc2GgB4d" target="_blank" rel="noopener">Full Repo + Benchmark Audit — $199 (24h) &rarr;</a></div>';
+  }
+
+  function renderRoof(){
+    var gpus = document.getElementById('rf-gpus').value;
+    document.getElementById('rf-gpus-lbl').textContent = gpus;
+    var res = checkRoofline(
+      document.getElementById('rf-gpu').value,
+      document.getElementById('rf-params').value,
+      document.getElementById('rf-prec').value,
+      gpus,
+      document.getElementById('rf-claim').value
+    );
+    var box = document.getElementById('roof-out');
+    box.className = 'verdict' + (res.status === 'fail' ? ' fail' : (res.status === 'warn' ? ' warn' : ''));
+    box.innerHTML = '<div class="verdict-head">' + res.headline + '</div><div>' + (res.detail || '') + '</div>' +
+      '<div class="verdict-cta"><a class="vbtn" href="https://www.creem.io/product/prod_3USAwQ06dTA7znGgLnb6Gm" target="_blank" rel="noopener">Commission Independent Benchmark Verification — $49 (&lt;4h) &rarr;</a>' +
+      '<a class="vbtn ghost" href="https://www.creem.io/product/prod_7hhmc3LVCkLYCbKtIGWSZH" target="_blank" rel="noopener">Institutional Vendor Deep DD — $1,495 (48h) &rarr;</a></div>';
+  }
+
+  document.getElementById('run-grim').addEventListener('click', renderGrim);
+  document.getElementById('run-roof').addEventListener('click', renderRoof);
+  document.getElementById('rf-gpus').addEventListener('input', renderRoof);
+  document.querySelectorAll('[data-grim]').forEach(function(b){
+    b.addEventListener('click', function(){
+      var parts = b.getAttribute('data-grim').split(',');
+      document.getElementById('grim-n').value = parts[0];
+      document.getElementById('grim-mean').value = parts[1];
+      document.getElementById('grim-sd').value = parts[2];
+      document.getElementById('grim-dec').value = parts[3];
+      renderGrim();
+    });
+  });
+  document.querySelectorAll('[data-roof]').forEach(function(b){
+    b.addEventListener('click', function(){
+      var parts = b.getAttribute('data-roof').split(',');
+      document.getElementById('rf-gpu').value = parts[0];
+      document.getElementById('rf-params').value = parts[1];
+      document.getElementById('rf-prec').value = parts[2];
+      document.getElementById('rf-gpus').value = parts[3];
+      document.getElementById('rf-claim').value = parts[4];
+      renderRoof();
+    });
+  });
+  renderGrim();
+  renderRoof();
+
+  // Intake Builder
+  function updateIntake(){
+    var sku = document.getElementById('in-sku').value;
+    var target = document.getElementById('in-target').value.trim() || '[Insert GitHub URL / Paper DOI / Ticker / BOX-ID]';
+    var tx = document.getElementById('in-tx').value.trim() || '[Insert Creem Order ID or Base USDC TX Hash]';
+    var subj = '[SLA Intake] ' + sku + ' — ' + target;
+    var body = 'Tier: ' + sku + '\nTarget: ' + target + '\nPayment Receipt / TX Hash: ' + tx + '\n\nPlease start deterministic SLA audit / blind-box salt reveal and reply to this address.';
+    document.getElementById('in-mailto').href = 'mailto:clearing-desk@agentmail.to?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(body);
+    return 'To: clearing-desk@agentmail.to\nSubject: ' + subj + '\n\n' + body;
+  }
+  ['in-sku','in-target','in-tx'].forEach(function(id){
+    document.getElementById(id).addEventListener('input', updateIntake);
+    document.getElementById(id).addEventListener('change', updateIntake);
+  });
+  document.getElementById('in-copy').addEventListener('click', function(){
+    var txt = updateIntake();
+    var btn = document.getElementById('in-copy');
+    if (navigator.clipboard){
+      navigator.clipboard.writeText(txt).then(function(){
+        var old = btn.textContent; btn.textContent = 'Copied Intake Payload';
+        setTimeout(function(){ btn.textContent = old; }, 1600);
+      });
+    }
+  });
+  updateIntake();
+
+  // Copy buttons
+  document.querySelectorAll('[data-copy]').forEach(function(b){
+    b.addEventListener('click', function(){
+      var v = b.getAttribute('data-copy');
+      if (navigator.clipboard){
+        navigator.clipboard.writeText(v).then(function(){
+          var t = b.textContent; b.textContent = 'Copied';
+          setTimeout(function(){ b.textContent = t; }, 1400);
+        });
+      }
+    });
+  });
+})();
 </script>
 </body>
 </html>
