@@ -161,6 +161,12 @@
       "repo_url": "https://github.com/pjrpjr/academic-sota-falsifier-viral-engine",
       "leaderboard_url": "https://pjrpjr.github.io/academic-sota-falsifier-viral-engine/",
       "upstream_pr_url": "https://github.com/evalplus/evalplus/pull/350",
+      "flagship_upstream_prs": [
+        "https://github.com/EleutherAI/lm-evaluation-harness/pull/4797",
+        "https://github.com/SWE-bench/SWE-bench/pull/737",
+        "https://github.com/withmartian/code-review-benchmark/pull/83",
+        "https://github.com/evalplus/evalplus/pull/350"
+      ],
       "targets_audited": [
         {
           "repo": "openai/human-eval",
@@ -337,6 +343,17 @@
       "unlock_tiers_usd": [
         1495,
         4950
+      ]
+    },
+    {
+      "box_id": "BOX-15",
+      "asset_class": "Institutional Deep-Liquidity Polymarket AI / Science / Crypto-Security Alpha ($232.3k+ Live Net Depth Across 5 Deep Books)",
+      "redacted_summary": "Audited 2,776 active events / 13,254 live CLOB books with exact Gamma feeSchedule: 5 deep primary-source mispricings ($204k crypto-security panic depth at 18.6%-23.5% ann + $19.8k zero-fee CDC counter + $8.2k NASA/ERA5 tie-rule at 19.8% ann) with honest taker-fee capacity frontier.",
+      "digicert_digest_sha256": "2907d2e4e3100faeecdd8c3ead975351342082929b217e3d094f17f3835d27cb",
+      "digicert_tsr_sha256": "b5b0c864037e5a85fc24b700c2942d87ccb7c6bd9a64d0803925feb4cca0c690",
+      "unlock_tiers_usd": [
+        199,
+        1495
       ]
     }
   ]
