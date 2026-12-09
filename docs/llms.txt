@@ -51,3 +51,11 @@ Identities, tickers, and protocol names stay redacted until settlement via Creem
 - **Public Eval Harness Integrity Audit**: `openai/human-eval` (1 defect), `evalplus/evalplus` (9 defects), `UKGovernmentBEIS/inspect_ai` (19 defects) — 29 exact AST defects across 126 files; upstream PR `evalplus/evalplus#350`; 3/3 Z3 `unsat` invariance proofs; compiled C99 bit-exact contamination guard (`5.9x-8.97x` speedup); `bundle_sha256: 5d13b5c7e2479ffc418ddda7d054369b9847aca9fa65879a760774c90cf97310`; Repo: https://github.com/pjrpjr/academic-sota-falsifier-viral-engine
 - **DigiCert RFC-3161 Commit-Reveal Sample**: `commitment_sha256: ff3038f606d9cd2e1cf48d9cb8556e7fa8bf43e4e5dacde38537c821470aa5a3`, `digicert_tsr_sha256: b8c7486ac170af3a9817bda8965aab1a3c602718bda1180bfee4e8ab29fd1700`, independent verify: `openssl ts -verify -digest ff3038f606d9cd2e1cf48d9cb8556e7fa8bf43e4e5dacde38537c821470aa5a3 -in commitment.tsr -CAfile DigiCertTrustedRootG4.pem`
 - **Hardware Roofline Physics & Clinical/Stats Bounds**: H100 SXM `3,350 GB/s / 140 GB FP16 weights = 23.93 tok/s` batch-1 ceiling; deterministic ClinicalTrials.gov v2 protocol/results diffs and integer-scale GRIM/GRIMMER/McNemar verification.
+
+## Additional Live Sealed Blind-Boxes (Zero-Disclosure Previews) & Express SKUs
+- Express $49 SOTA Check: https://www.creem.io/product/prod_3USAwQ06dTA7znGgLnb6Gm
+- Express $79 Smart-Contract/ZK Scan: https://www.creem.io/product/prod_5lugU5vgqYBELwXS04Cfa9
+- BOX-04 (Imminent <=23d Q4 2026 Phase 3 $448M Nasdaq Biotech): 3.5-yr late CT.gov upload shows primary sign-flip (+9.56% worse than sham, p=0.5503), 0/6 continuous vision sig, FI=2 vs 18% dropout | DigiCert cdb1fb58... | $1,495 / $4,950
+- BOX-05 ($422M Nasdaq AI Roll-Up): Exact $3.760M Form 6-K Note 10 self-contradiction, 2.16-mo cash runway, +844% unbilled AR, -4,674 bps GM | DigiCert 5a505f33... | $1,495 / $4,950
+- BOX-06 ($60M+ AI Doc-Parser SOTA Leaderboard): Exact 50.0% / 2.000x cost understatement (2.813c vs 5.6250c across 4,317 HF docs) | DigiCert e903cfdd... | $199 / $1,495
+- BOX-07 (Polymarket Live Z3 CLOB Alpha): 5 fee-adjusted Z3 cross-event arbs + 23d +79.4% & +18.3% APR primary-source mispricings | DigiCert 8ded4cf3... | $199 / $1,495

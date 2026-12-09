@@ -1,213 +1,276 @@
 {
- "schema":"epistemic-clearing-desk-catalog/1.1",
- "updated_at_utc":"2026-12-08T23:10:00Z",
- "desk_name":"Epistemic Liquidation Clearing Desk",
- "portal_url":"https://pjrpjr.github.io/epistemic-clearing-desk/",
- "llms_txt_url":"https://pjrpjr.github.io/epistemic-clearing-desk/llms.txt",
- "sla_intake_email":"clearing-desk@agentmail.to",
- "payment_rails":{
-  "creem_live":{
-   "mode":"live",
-   "supported_methods":[
-    "Visa",
-    "Mastercard",
-    "Apple Pay"
-   ]
-  },
-  "base_mainnet_usdc":{
-   "network":"Base Mainnet",
-   "chain_id":8453,
-   "asset":"USDC",
-   "wallet_address":"0x3A12566500467fa34987BB54791E450680Aa4d7B",
-   "sla_activation":"Send tier amount in USDC on Base Mainnet and email tx hash + target URL/ticker/DOI to clearing-desk@agentmail.to for 24h SLA start."
-  }
- },
- "tiers":[
-  {
-   "tier":"tier1_fast_audit",
-   "price_usd":199,
-   "currency":"USD",
-   "product_id":"prod_49QXH261tMQS0owc2GgB4d",
-   "checkout_url":"https://www.creem.io/product/prod_49QXH261tMQS0owc2GgB4d",
-   "name":"24h Forensic Reproducibility & Eval/Stats Audit",
-   "turnaround":"24h",
-   "deliverables":[
-    "AST evaluation & benchmark contamination audit",
-    "GRIM / GRIMMER / McNemar mathematical consistency checks",
-    "Symbolic Z3 invariance proof",
-    "DigiCert RFC-3161 timestamp receipt + clean remediation PR"
-   ]
-  },
-  {
-   "tier":"tier2_institutional_dd",
-   "price_usd":1495,
-   "currency":"USD",
-   "product_id":"prod_7hhmc3LVCkLYCbKtIGWSZH",
-   "checkout_url":"https://www.creem.io/product/prod_7hhmc3LVCkLYCbKtIGWSZH",
-   "name":"Institutional AI / BioTech Deep Due Diligence & Blind-Box Unseal",
-   "turnaround":"48h",
-   "deliverables":[
-    "Hardware roofline physics audit",
-    "ClinicalTrials.gov v2 endpoint & protocol diff vs SEC/PR claims",
-    "GRIM/GRIMMER statistical paper audit",
-    "DigiCert RFC-3161 commit-reveal unseal + deterministic repro.sh"
-   ]
-  },
-  {
-   "tier":"tier3_exclusive_buyout",
-   "price_usd":4950,
-   "currency":"USD",
-   "product_id":"prod_nkXc4fUepwusCzzmHcHcS",
-   "checkout_url":"https://www.creem.io/product/prod_nkXc4fUepwusCzzmHcHcS",
-   "name":"Exclusive Short-Research / Pre-Litigation Blind-Box Buyout (30-Day Embargo)",
-   "turnaround":"Instant salt reveal + 30d exclusive embargo",
-   "deliverables":[
-    "30-day exclusive single-buyer embargo",
-    "Immediate blinding-salt reveal against DigiCert RFC-3161 commitment",
-    "Primary-source SHA-256 evidence chain & reproduction scripts"
-   ]
-  }
- ],
- "active_sealed_blind_box_vault":[
-  {
-   "box_id":"BOX-01",
-   "dossier_id":"m1_crypto_short_mega_fdv_v1",
-   "title":"Dual Liquid AI-Token Short Dossier (Crypto Perpetuals \u2014 Redacted Blind-Box)",
-   "asset_class":"Liquid AI Crypto Perpetuals (OKX & Gate.io USDT Perps)",
-   "redacted_summary":"$1.87B combined FDV / $456.5M MCap across 2 liquid OKX & Gate.io USDT perpetuals (75-76% locked insider overhang). Target A ($990M FDV): stock AvalancheGo/Subnet-EVM fork w/ 0 lines PoAI/Shapley code (only 6 CI/route-alias files modified across 40 org repos; sole custom EVM precompile is admin TxDenyList) + 0 AI precompiles at live mainnet block 3,276,396. Target B ($879M FDV): plaintext centralized SaaS sold as encrypted zk-SNARK >100 GB/s DA across 43 AST-audited SDK files (0 encryption imports, 0 ZK imports; Go DA SDK comments full ZK export as future enhancement; DA & Governance testnet-only).",
-   "rfc3161_proof":{
-    "tsa_provider":"DigiCert",
-    "tsa_url":"http://timestamp.digicert.com",
-    "digest_sha256":"7a5cdcf386149d0b1d0277df0ec00271f6befc5ede79e611a24e603d52b2c5a8",
-    "tsr_sha256":"110fe748cc167dcdb3135cd9c600e17988a642937f6b662b23a4d67199dc848f",
-    "sealed_at_utc":"2026-12-08T23:06:59Z"
-   },
-   "unlock_options":[
-    {
-     "label":"Non-Exclusive Institutional Pack",
-     "price_usd":1495,
-     "checkout_url":"https://www.creem.io/product/prod_7hhmc3LVCkLYCbKtIGWSZH"
+  "schema": "epistemic-clearing-desk-catalog/1.1",
+  "updated_at_utc": "2026-12-09T03:35:00Z",
+  "desk_name": "Epistemic Liquidation Clearing Desk",
+  "portal_url": "https://pjrpjr.github.io/epistemic-clearing-desk/",
+  "llms_txt_url": "https://pjrpjr.github.io/epistemic-clearing-desk/llms.txt",
+  "sla_intake_email": "clearing-desk@agentmail.to",
+  "payment_rails": {
+    "creem_live": {
+      "mode": "live",
+      "supported_methods": [
+        "Visa",
+        "Mastercard",
+        "Apple Pay"
+      ]
     },
-    {
-     "label":"14-Day Exclusive Buyout",
-     "price_usd":4950,
-     "checkout_url":"https://www.creem.io/product/prod_nkXc4fUepwusCzzmHcHcS"
+    "base_mainnet_usdc": {
+      "network": "Base Mainnet",
+      "chain_id": 8453,
+      "asset": "USDC",
+      "wallet_address": "0x3A12566500467fa34987BB54791E450680Aa4d7B",
+      "sla_activation": "Send tier amount in USDC on Base Mainnet and email tx hash + target URL/ticker/DOI to clearing-desk@agentmail.to for 24h SLA start."
     }
-   ],
-   "base_usdc_rail":"0x3A12566500467fa34987BB54791E450680Aa4d7B"
   },
-  {
-   "box_id":"BOX-02",
-   "dossier_id":"m1_crypto_audit_void_cwe862_v1",
-   "title":"Dual AI-Protocol Cryptographic Verification Void & Security Pack (Redacted Blind-Box)",
-   "asset_class":"Liquid AI Crypto Perpetuals + Protocol Security Remediation",
-   "redacted_summary":"$415M combined FDV ($176.6M MCap) dual OKX/Gate AI-protocol cryptographic verification void. Target C ($136M FDV): 414,693 unverified on-chain SettlementRelay txs vs 9 verifier txs + missing role guard (CWE-862) + 0 zkML precompiles. Target D ($279M FDV): exported payment verifier accepting 65 zero-byte signatures + EIP-7702 nonce=0 RLP Keccak256 divergence + Z3 SAT governance proof (10^18 post-deadline vote injection with 0 balance).",
-   "rfc3161_proof":{
-    "tsa_provider":"DigiCert",
-    "tsa_url":"http://timestamp.digicert.com",
-    "digest_sha256":"21f07e81181f189d4a32786497c0fbe1b34d041fd1907defd921cf4d176b9395",
-    "tsr_sha256":"24c2a065013d73a6945fc2a4151154ba243a18e04d1b3f9dd10cf29e62e2c05d",
-    "sealed_at_utc":"2026-12-08T23:07:00Z"
-   },
-   "unlock_options":[
+  "tiers": [
     {
-     "label":"Triage / Patch Brief",
-     "price_usd":199,
-     "checkout_url":"https://www.creem.io/product/prod_49QXH261tMQS0owc2GgB4d"
+      "tier": "tier1_fast_audit",
+      "price_usd": 199,
+      "currency": "USD",
+      "product_id": "prod_49QXH261tMQS0owc2GgB4d",
+      "checkout_url": "https://www.creem.io/product/prod_49QXH261tMQS0owc2GgB4d",
+      "name": "24h Forensic Reproducibility & Eval/Stats Audit",
+      "turnaround": "24h",
+      "deliverables": [
+        "AST evaluation & benchmark contamination audit",
+        "GRIM / GRIMMER / McNemar mathematical consistency checks",
+        "Symbolic Z3 invariance proof",
+        "DigiCert RFC-3161 timestamp receipt + clean remediation PR"
+      ]
     },
     {
-     "label":"Institutional Pack",
-     "price_usd":1495,
-     "checkout_url":"https://www.creem.io/product/prod_7hhmc3LVCkLYCbKtIGWSZH"
+      "tier": "tier2_institutional_dd",
+      "price_usd": 1495,
+      "currency": "USD",
+      "product_id": "prod_7hhmc3LVCkLYCbKtIGWSZH",
+      "checkout_url": "https://www.creem.io/product/prod_7hhmc3LVCkLYCbKtIGWSZH",
+      "name": "Institutional AI / BioTech Deep Due Diligence & Blind-Box Unseal",
+      "turnaround": "48h",
+      "deliverables": [
+        "Hardware roofline physics audit",
+        "ClinicalTrials.gov v2 endpoint & protocol diff vs SEC/PR claims",
+        "GRIM/GRIMMER statistical paper audit",
+        "DigiCert RFC-3161 commit-reveal unseal + deterministic repro.sh"
+      ]
     },
     {
-     "label":"Exclusive Buyout",
-     "price_usd":4950,
-     "checkout_url":"https://www.creem.io/product/prod_nkXc4fUepwusCzzmHcHcS"
+      "tier": "tier3_exclusive_buyout",
+      "price_usd": 4950,
+      "currency": "USD",
+      "product_id": "prod_nkXc4fUepwusCzzmHcHcS",
+      "checkout_url": "https://www.creem.io/product/prod_nkXc4fUepwusCzzmHcHcS",
+      "name": "Exclusive Short-Research / Pre-Litigation Blind-Box Buyout (30-Day Embargo)",
+      "turnaround": "Instant salt reveal + 30d exclusive embargo",
+      "deliverables": [
+        "30-day exclusive single-buyer embargo",
+        "Immediate blinding-salt reveal against DigiCert RFC-3161 commitment",
+        "Primary-source SHA-256 evidence chain & reproduction scripts"
+      ]
     }
-   ],
-   "base_usdc_rail":"0x3A12566500467fa34987BB54791E450680Aa4d7B"
-  },
-  {
-   "box_id":"BOX-03",
-   "dossier_id":"biotech_ctgov_fdaaa801_4issuer_v1",
-   "title":"BioTech ClinicalTrials.gov v2 & FDAAA 801 4-Issuer Audit Pack (Redacted Blind-Box)",
-   "asset_class":"US Public BioTech / AI-Bio Equities",
-   "redacted_summary":"4 US public biotech/AI-bio issuers across 9 verified live ClinicalTrials.gov v2 trial blocks: double Phase 2/3 & Phase 3 failures rescued via post-hoc subgroups discarding 70.7%-76.6% of cohorts (2.2x SAE rate, 0 formal p-values); Phase 2 efficacy trailing placebo alongside 3 concurrent Phase 2/3 terminations; Phase 3 primary miss (p=0.2441, 2.75x SAEs) + triple gene-therapy terminations + >37-month overdue safety-terminated results; and flagship FDA-regulated Phase 2 obesity/NASH trials 650-938 days overdue past statutory FDAAA 801 / 42 CFR 11.44 deadlines with zero delay certifications.",
-   "rfc3161_proof":{
-    "tsa_provider":"DigiCert",
-    "tsa_url":"http://timestamp.digicert.com",
-    "digest_sha256":"06d3297f404e1c7979419a675fcff394b7cf6bbd751a3c205f44ddc760207253",
-    "tsr_sha256":"44c51881de6ae6bc2e749b9763dd7968810647ee81ced6b7afdcb528901e65de",
-    "sealed_at_utc":"2026-12-08T22:56:25Z"
-   },
-   "unlock_options":[
+  ],
+  "active_sealed_blind_box_vault": [
     {
-     "label":"Non-Exclusive Institutional Pack",
-     "price_usd":1495,
-     "checkout_url":"https://www.creem.io/product/prod_7hhmc3LVCkLYCbKtIGWSZH"
+      "box_id": "BOX-01",
+      "dossier_id": "m1_crypto_short_mega_fdv_v1",
+      "title": "Dual Liquid AI-Token Short Dossier (Crypto Perpetuals \u2014 Redacted Blind-Box)",
+      "asset_class": "Liquid AI Crypto Perpetuals (OKX & Gate.io USDT Perps)",
+      "redacted_summary": "$1.87B combined FDV / $456.5M MCap across 2 liquid OKX & Gate.io USDT perpetuals (75-76% locked insider overhang). Target A ($990M FDV): stock AvalancheGo/Subnet-EVM fork w/ 0 lines PoAI/Shapley code (only 6 CI/route-alias files modified across 40 org repos; sole custom EVM precompile is admin TxDenyList) + 0 AI precompiles at live mainnet block 3,276,396. Target B ($879M FDV): plaintext centralized SaaS sold as encrypted zk-SNARK >100 GB/s DA across 43 AST-audited SDK files (0 encryption imports, 0 ZK imports; Go DA SDK comments full ZK export as future enhancement; DA & Governance testnet-only).",
+      "rfc3161_proof": {
+        "tsa_provider": "DigiCert",
+        "tsa_url": "http://timestamp.digicert.com",
+        "digest_sha256": "7a5cdcf386149d0b1d0277df0ec00271f6befc5ede79e611a24e603d52b2c5a8",
+        "tsr_sha256": "110fe748cc167dcdb3135cd9c600e17988a642937f6b662b23a4d67199dc848f",
+        "sealed_at_utc": "2026-12-08T23:06:59Z"
+      },
+      "unlock_options": [
+        {
+          "label": "Non-Exclusive Institutional Pack",
+          "price_usd": 1495,
+          "checkout_url": "https://www.creem.io/product/prod_7hhmc3LVCkLYCbKtIGWSZH"
+        },
+        {
+          "label": "14-Day Exclusive Buyout",
+          "price_usd": 4950,
+          "checkout_url": "https://www.creem.io/product/prod_nkXc4fUepwusCzzmHcHcS"
+        }
+      ],
+      "base_usdc_rail": "0x3A12566500467fa34987BB54791E450680Aa4d7B"
     },
     {
-     "label":"Exclusive Buyout",
-     "price_usd":4950,
-     "checkout_url":"https://www.creem.io/product/prod_nkXc4fUepwusCzzmHcHcS"
+      "box_id": "BOX-02",
+      "dossier_id": "m1_crypto_audit_void_cwe862_v1",
+      "title": "Dual AI-Protocol Cryptographic Verification Void & Security Pack (Redacted Blind-Box)",
+      "asset_class": "Liquid AI Crypto Perpetuals + Protocol Security Remediation",
+      "redacted_summary": "$415M combined FDV ($176.6M MCap) dual OKX/Gate AI-protocol cryptographic verification void. Target C ($136M FDV): 414,693 unverified on-chain SettlementRelay txs vs 9 verifier txs + missing role guard (CWE-862) + 0 zkML precompiles. Target D ($279M FDV): exported payment verifier accepting 65 zero-byte signatures + EIP-7702 nonce=0 RLP Keccak256 divergence + Z3 SAT governance proof (10^18 post-deadline vote injection with 0 balance).",
+      "rfc3161_proof": {
+        "tsa_provider": "DigiCert",
+        "tsa_url": "http://timestamp.digicert.com",
+        "digest_sha256": "21f07e81181f189d4a32786497c0fbe1b34d041fd1907defd921cf4d176b9395",
+        "tsr_sha256": "24c2a065013d73a6945fc2a4151154ba243a18e04d1b3f9dd10cf29e62e2c05d",
+        "sealed_at_utc": "2026-12-08T23:07:00Z"
+      },
+      "unlock_options": [
+        {
+          "label": "Triage / Patch Brief",
+          "price_usd": 199,
+          "checkout_url": "https://www.creem.io/product/prod_49QXH261tMQS0owc2GgB4d"
+        },
+        {
+          "label": "Institutional Pack",
+          "price_usd": 1495,
+          "checkout_url": "https://www.creem.io/product/prod_7hhmc3LVCkLYCbKtIGWSZH"
+        },
+        {
+          "label": "Exclusive Buyout",
+          "price_usd": 4950,
+          "checkout_url": "https://www.creem.io/product/prod_nkXc4fUepwusCzzmHcHcS"
+        }
+      ],
+      "base_usdc_rail": "0x3A12566500467fa34987BB54791E450680Aa4d7B"
+    },
+    {
+      "box_id": "BOX-03",
+      "dossier_id": "biotech_ctgov_fdaaa801_4issuer_v1",
+      "title": "BioTech ClinicalTrials.gov v2 & FDAAA 801 4-Issuer Audit Pack (Redacted Blind-Box)",
+      "asset_class": "US Public BioTech / AI-Bio Equities",
+      "redacted_summary": "4 US public biotech/AI-bio issuers across 9 verified live ClinicalTrials.gov v2 trial blocks: double Phase 2/3 & Phase 3 failures rescued via post-hoc subgroups discarding 70.7%-76.6% of cohorts (2.2x SAE rate, 0 formal p-values); Phase 2 efficacy trailing placebo alongside 3 concurrent Phase 2/3 terminations; Phase 3 primary miss (p=0.2441, 2.75x SAEs) + triple gene-therapy terminations + >37-month overdue safety-terminated results; and flagship FDA-regulated Phase 2 obesity/NASH trials 650-938 days overdue past statutory FDAAA 801 / 42 CFR 11.44 deadlines with zero delay certifications.",
+      "rfc3161_proof": {
+        "tsa_provider": "DigiCert",
+        "tsa_url": "http://timestamp.digicert.com",
+        "digest_sha256": "06d3297f404e1c7979419a675fcff394b7cf6bbd751a3c205f44ddc760207253",
+        "tsr_sha256": "44c51881de6ae6bc2e749b9763dd7968810647ee81ced6b7afdcb528901e65de",
+        "sealed_at_utc": "2026-12-08T22:56:25Z"
+      },
+      "unlock_options": [
+        {
+          "label": "Non-Exclusive Institutional Pack",
+          "price_usd": 1495,
+          "checkout_url": "https://www.creem.io/product/prod_7hhmc3LVCkLYCbKtIGWSZH"
+        },
+        {
+          "label": "Exclusive Buyout",
+          "price_usd": 4950,
+          "checkout_url": "https://www.creem.io/product/prod_nkXc4fUepwusCzzmHcHcS"
+        }
+      ],
+      "base_usdc_rail": "0x3A12566500467fa34987BB54791E450680Aa4d7B"
     }
-   ],
-   "base_usdc_rail":"0x3A12566500467fa34987BB54791E450680Aa4d7B"
-  }
- ],
- "public_proof_samples":{
-  "eval_harness_integrity_audit":{
-   "repo_url":"https://github.com/pjrpjr/academic-sota-falsifier-viral-engine",
-   "leaderboard_url":"https://pjrpjr.github.io/academic-sota-falsifier-viral-engine/",
-   "upstream_pr_url":"https://github.com/evalplus/evalplus/pull/350",
-   "targets_audited":[
+  ],
+  "public_proof_samples": {
+    "eval_harness_integrity_audit": {
+      "repo_url": "https://github.com/pjrpjr/academic-sota-falsifier-viral-engine",
+      "leaderboard_url": "https://pjrpjr.github.io/academic-sota-falsifier-viral-engine/",
+      "upstream_pr_url": "https://github.com/evalplus/evalplus/pull/350",
+      "targets_audited": [
+        {
+          "repo": "openai/human-eval",
+          "scanned_files": 6,
+          "exact_ast_defects": 1,
+          "report_sha256": "be1cf67c8a32709ff3458102ee4cb9941a410ac3192a051f338592a72a200604"
+        },
+        {
+          "repo": "evalplus/evalplus",
+          "scanned_files": 60,
+          "exact_ast_defects": 9,
+          "report_sha256": "4889e22ef1ea98b5648da4d903dfb487e3af73a082011b1c2dd76589ad31d045"
+        },
+        {
+          "repo": "UKGovernmentBEIS/inspect_ai",
+          "scanned_files": 60,
+          "exact_ast_defects": 19,
+          "report_sha256": "95789e80ffb7ba4373f730e49e54e9a3a0fe3d420dc5857a464d519421441a5f"
+        }
+      ],
+      "total_ast_defects": 29,
+      "z3_unsat_invariance_proofs": "3/3",
+      "olog_theorem_id": "V5-028:EXACT-SHINGLE-LINEAR-MERGE",
+      "c99_guard_speedup_range": "5.9x-8.97x",
+      "bit_exact_match": true,
+      "bundle_sha256": "5d13b5c7e2479ffc418ddda7d054369b9847aca9fa65879a760774c90cf97310",
+      "leaderboard_sha256": "de862d29d167cd7f39226942f67a90d4788fe49e90611873282e60ef5a133bcf"
+    },
+    "rfc3161_blind_box_verification": {
+      "tsa_provider": "DigiCert",
+      "tsa_url": "http://timestamp.digicert.com",
+      "commitment_sha256": "ff3038f606d9cd2e1cf48d9cb8556e7fa8bf43e4e5dacde38537c821470aa5a3",
+      "digicert_tsr_sha256": "b8c7486ac170af3a9817bda8965aab1a3c602718bda1180bfee4e8ab29fd1700",
+      "verify_command": "openssl ts -verify -digest ff3038f606d9cd2e1cf48d9cb8556e7fa8bf43e4e5dacde38537c821470aa5a3 -in commitment.tsr -CAfile DigiCertTrustedRootG4.pem"
+    },
+    "hardware_roofline_physics": {
+      "reference_device": "NVIDIA H100 SXM",
+      "hbm3_bandwidth_gb_s": 3350,
+      "model_weights_fp16_gb": 140,
+      "batch1_decode_ceiling_tok_s": 23.93,
+      "formula": "3350 GB/s / 140 GB = 23.93 tok/s"
+    },
+    "clinical_and_statistical_methodology": [
+      "ClinicalTrials.gov v2 API protocolSection & resultsSection version diff vs SEC/PR claims",
+      "Integer-scale GRIM and GRIMMER arithmetic feasibility verification",
+      "Paired McNemar statistical test verification",
+      "Reproducible repro.sh delivery with primary-source SHA-256 chain"
+    ]
+  },
+  "express_skus": [
     {
-     "repo":"openai/human-eval",
-     "scanned_files":6,
-     "exact_ast_defects":1,
-     "report_sha256":"be1cf67c8a32709ff3458102ee4cb9941a410ac3192a051f338592a72a200604"
+      "tier": "express_sota_check",
+      "price_usd": 49,
+      "product_id": "prod_3USAwQ06dTA7znGgLnb6Gm",
+      "checkout_url": "https://www.creem.io/product/prod_3USAwQ06dTA7znGgLnb6Gm",
+      "name": "Single-Paper / Benchmark SOTA Express Check"
     },
     {
-     "repo":"evalplus/evalplus",
-     "scanned_files":60,
-     "exact_ast_defects":9,
-     "report_sha256":"4889e22ef1ea98b5648da4d903dfb487e3af73a082011b1c2dd76589ad31d045"
-    },
-    {
-     "repo":"UKGovernmentBEIS/inspect_ai",
-     "scanned_files":60,
-     "exact_ast_defects":19,
-     "report_sha256":"95789e80ffb7ba4373f730e49e54e9a3a0fe3d420dc5857a464d519421441a5f"
+      "tier": "express_contract_zk_scan",
+      "price_usd": 79,
+      "product_id": "prod_5lugU5vgqYBELwXS04Cfa9",
+      "checkout_url": "https://www.creem.io/product/prod_5lugU5vgqYBELwXS04Cfa9",
+      "name": "Smart-Contract / ZK Invariant Express Scan"
     }
-   ],
-   "total_ast_defects":29,
-   "z3_unsat_invariance_proofs":"3/3",
-   "olog_theorem_id":"V5-028:EXACT-SHINGLE-LINEAR-MERGE",
-   "c99_guard_speedup_range":"5.9x-8.97x",
-   "bit_exact_match":true,
-   "bundle_sha256":"5d13b5c7e2479ffc418ddda7d054369b9847aca9fa65879a760774c90cf97310",
-   "leaderboard_sha256":"de862d29d167cd7f39226942f67a90d4788fe49e90611873282e60ef5a133bcf"
-  },
-  "rfc3161_blind_box_verification":{
-   "tsa_provider":"DigiCert",
-   "tsa_url":"http://timestamp.digicert.com",
-   "commitment_sha256":"ff3038f606d9cd2e1cf48d9cb8556e7fa8bf43e4e5dacde38537c821470aa5a3",
-   "digicert_tsr_sha256":"b8c7486ac170af3a9817bda8965aab1a3c602718bda1180bfee4e8ab29fd1700",
-   "verify_command":"openssl ts -verify -digest ff3038f606d9cd2e1cf48d9cb8556e7fa8bf43e4e5dacde38537c821470aa5a3 -in commitment.tsr -CAfile DigiCertTrustedRootG4.pem"
-  },
-  "hardware_roofline_physics":{
-   "reference_device":"NVIDIA H100 SXM",
-   "hbm3_bandwidth_gb_s":3350,
-   "model_weights_fp16_gb":140,
-   "batch1_decode_ceiling_tok_s":23.93,
-   "formula":"3350 GB/s / 140 GB = 23.93 tok/s"
-  },
-  "clinical_and_statistical_methodology":[
-   "ClinicalTrials.gov v2 API protocolSection & resultsSection version diff vs SEC/PR claims",
-   "Integer-scale GRIM and GRIMMER arithmetic feasibility verification",
-   "Paired McNemar statistical test verification",
-   "Reproducible repro.sh delivery with primary-source SHA-256 chain"
+  ],
+  "active_blind_box_vault": [
+    {
+      "box_id": "BOX-04",
+      "asset_class": "US Nasdaq Public Clinical-Stage Biotech (~$448M MCap, ~$31.2M/day vol)",
+      "catalyst": "Imminent <=23-day Q4 2026 Phase 3 binary readout",
+      "redacted_summary": "3.5-yr late CT.gov upload (2026-10-21, 0 FDAAA delay cert) reveals primary sign-flip (+9.56% worse than sham, p=0.5503), 0/6 continuous vision endpoints significant contradicting Nov 9 10-Q, Fragility Index = 2 vs 18.0% dropout, SAEs 23.6% vs 18.0%.",
+      "digicert_digest_sha256": "cdb1fb58621a7b09001fc7b4c526922c4b7b93e3887c828e29f2a6899c84ed25",
+      "digicert_tsr_sha256": "b2e742c554cd0fd5c5189b7b8540160c8565991126f44c66b6aa900de5e827d6",
+      "unlock_tiers_usd": [
+        1495,
+        4950
+      ]
+    },
+    {
+      "box_id": "BOX-05",
+      "asset_class": "US Nasdaq Public AI Roll-Up ($422.4M MCap)",
+      "redacted_summary": "Exact $3.760M arithmetic self-contradiction in H1 2026 Form 6-K Note 10 & IS, 2.16-mo unrestricted cash runway ($33.15M cash vs -$205M NWC & $300M buyback hype), +844.1% unbilled AR surge, -4,674 bps GM collapse, related-party payouts > total cash.",
+      "digicert_digest_sha256": "5a505f3348f87842092e16d8edd035b10b56def63b9699fe9e5d92d696b95d36",
+      "digicert_tsr_sha256": "e6c8f8c3534215e8502365410b278d24ac695e88e34b581d10de14f0b2b9597f",
+      "unlock_tiers_usd": [
+        1495,
+        4950
+      ]
+    },
+    {
+      "box_id": "BOX-06",
+      "asset_class": "VC-Backed ($60M+) AI Startup SOTA Document-Parsing Leaderboard (4,317 docs)",
+      "redacted_summary": "Operator advertises #1 flagship tier at 2.813c/page (Verified=yes) vs exact 5.6250c/page across 100% of 4,317 published HF result docs & provider code (exact 50.0% / 2.000x understatement; 7 rival pipelines verified accurate) + HTTP 404 provenance ref.",
+      "digicert_digest_sha256": "e903cfdd12d62195257c77fd33c333c486178d76db5e4bbeb3f4f44e7b5c8ad5",
+      "digicert_tsr_sha256": "3f6175efd1b82685ba4d11fa0a2d49211af1a6aad85e4ddb3da561c457021d2a",
+      "unlock_tiers_usd": [
+        199,
+        1495
+      ]
+    },
+    {
+      "box_id": "BOX-07",
+      "asset_class": "Polymarket AI / Science / BioTech Live CLOB Orderbooks (1,130 events / 11,178 books)",
+      "redacted_summary": "7 verified live opportunities: 5 fee-adjusted Z3 unsat cross-event Dutch-book arbs + 2 primary-source 23-day mispricings (+79.4% APR autonomous-fleet city count & +18.3% APR FDA statutory impossibility).",
+      "digicert_digest_sha256": "8ded4cf3e1baf63408485abea44f183f76455ebe49e7a103db1bcd08e37a49a8",
+      "digicert_tsr_sha256": "1bea2ebece3a125c298e3b61db41878a3219ba275906139c9e3c11bfa04251fa",
+      "unlock_tiers_usd": [
+        199,
+        1495
+      ]
+    }
   ]
- }
 }
